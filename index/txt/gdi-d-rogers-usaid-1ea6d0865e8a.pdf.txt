@@ -1,0 +1,76 @@
+11
+
+Current Efforts to Combat
+Disinformation Face Challenges.
+
+• Fact checking is not enough, and can even
+exacerbate the problem by calling attention to and
+inadvertently amplifying the adversarial narrative.
+
+• Commercially driven efforts face conflicts when
+profit and principle collide, and tech platforms face
+strong business model backlash in the face of
+intervention.
+
+• There is a chasm of mistrust between public
+entities like governments and for-profit private
+• Many solutions don’t scale due to lack of
+entities like platform tech companies, and no one is
+expertise or lack of technological sophistication.
+clearly responsible.
+
+16
+
+Policy Interventions to Counter
+Disinformation
+
+For more on this, see my 2021 Op-Ed:
+https://time.com/5944432/how-to-fightdisinformation-online/
+
+Antitrust Enforcement
+
+Privacy Regulation
+
+Platform Liability Reform
+
+Right now, the digital ad tech market is dominated by
+two companies, Facebook and Google. Advertisers
+from around the world pay on average two thirds of
+their budget to just these two companies.
+
+Personal data is the fuel that powers the algorithmic
+distortion engine that is modern social media, which
+at this point is creating a personalized, warped reality
+for each individual among over half the world’s
+population.
+
+Section 230 essentially makes internet platforms
+immune to legal liability for both the content that
+users post and the decisions they make to remove
+that content. Social media recommender algorithms
+shape the reality of over half the world’s population.
+
+But targeted advertising has also robbed traditional
+media outlets of their primary asset: Their audience.
+This effect has devastated publisher revenues and
+destroyed the business models that previously
+supported quality journalism, leaving a news vacuum
+that is being filled by disinformation.
+
+And yet, because of a specific legal carveout created
+a quarter century ago, these platforms are immune
+from nearly all legal liability. Their algorithms can
+recommend users join white supremacist groups,
+amplify conspiracy theories, promote eating disorders
+to teen girls, and even inspire genocide, yet they
+remain legally immune.
+
+Yet advertisers have little to no say over where their
+ads are appearing. When the advertisers complain—
+as many did last summer as part of the
+#StopHateForProfit campaign—these companies
+simply defy them. They have little incentive to better
+serve their customers by blocking ads—and
+funding—to sites peddling disinformation and hate.
+
+
