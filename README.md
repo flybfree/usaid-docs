@@ -5,8 +5,8 @@ search, tagging/summaries, and cross-document entity/relationship analysis.
 
 ## Layout
 - `docs/` — downloaded documents, organized by source path
-- `index/` — generated metadata (title, url, date, tags, summary, entities)
-- `tools/` — crawler, indexer, search, graph builders
+- `index/manifest.json` — machine-readable manifest (url, file, status, ctype, bytes, sha256), derived from disk; full metadata (title, date, tags, summary, entities) is NOT yet generated
+- `tools/download.py` — live-fetch downloader for the file-links.txt list
 
 ## Provenance discipline
 - Everything here is a live fetch (not a Wayback snapshot).
@@ -14,5 +14,7 @@ search, tagging/summaries, and cross-document entity/relationship analysis.
 - The mirror is only as current as the last crawl.
 
 ## Re-crawl
-`python3 tools/crawl.py` — fetches current document links from the site.
-Run it again when new documents appear.
+`python3 tools/download.py` — re-fetches documents listed in
+`file-links.txt` (workspace of the browser-use crawl used for the original
+mirror). Full-text search, tagging, summaries, and graph building are
+NOT implemented yet.
