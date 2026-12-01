@@ -135,7 +135,21 @@ def search(q, limit=10):
     print(f'\n{len(rows)} hits')
     con.close()
 
+def load_summaries():
+    import json as _json
+    out = {}
+    sp = Path('/home/rich/usaid-docs/index/summaries.jsonl')
+    if sp.exists():
+        for line in sp.read_text().splitlines():
+            try:
+                rec = _json.loads(line)
+                out[rec['file']] = rec
+            except Exception:
+                pass
+    return out
+
 def show(name_substr, limit=5):
+    summaries = load_summaries()
     con = sqlite3.connect(DB)
     rows = con.execute('SELECT file, title, tags, excerpt FROM docs WHERE title LIKE ? OR file LIKE ? LIMIT ?',
                        (f'%{name_substr}%', f'%{name_substr}%', limit)).fetchall()
@@ -144,7 +158,13 @@ def show(name_substr, limit=5):
         for x in json.loads(tags):
             if x not in seen:
                 seen.add(x); tags_out.append(x)
-        print(f'\n{f}\n  title: {t}\n  tags: {", ".join(tags_out)}\n  excerpt: {ex[:400]}')
+        sumrec = summaries.get(f)
+        print(f'\n{f}\n  title: {t}\n  tags: {", ".join(tags_out)}')
+        if sumrec:
+            print(f'  model summary: {sumrec["summary"]}')
+        else:
+            print(f'  model summary: (not generated — skipped)')
+        print(f'  excerpt: {ex[:400]}')
     print(f'\n{len(rows)} matches')
     con.close()
 
@@ -180,6 +200,8 @@ def main():
     s = sub.add_parser('search'); s.add_argument('query'); s.add_argument('-n', type=int, default=10)
     s = sub.add_parser('show'); s.add_argument('name')
     s = sub.add_parser('similar'); s.add_argument('name'); s.add_argument('-n', type=int, default=5)
+    sub.add_parser('graph')
+    s = sub.add_parser('entity'); s.add_argument('name'); s.add_argument('-n', type=int, default=20)
     args = ap.parse_args()
     if args.cmd == 'build':
         build()
@@ -189,6 +211,102 @@ def main():
         show(args.name)
     elif args.cmd == 'similar':
         similar(args.name, args.n)
+    elif args.cmd == 'graph':
+        build_graph()
+    elif args.cmd == 'entity':
+        entity_query(args.name, args.n)
+
+
+def build_graph():
+    """Named-entity graph from index/entities.jsonl."""
+    import collections
+    from pathlib import Path as P
+    ent_path = P('/home/rich/usaid-docs/index/entities.jsonl')
+    if not ent_path.exists():
+        print('no entities.jsonl yet')
+        return
+    by_doc = collections.defaultdict(list)
+    doc_type = {}
+    for line in ent_path.read_text().splitlines():
+        try:
+            rec = json.loads(line)
+        except Exception:
+            continue
+        by_doc[rec['file']].append((rec['entity'], rec['type']))
+    entity_types = {}
+    entity_docs = collections.defaultdict(list)
+    for doc, ents in by_doc.items():
+        for name, etype in ents:
+            entity_types.setdefault(name, set()).add(etype)
+            if doc not in entity_docs[name]:
+                entity_docs[name].append(doc)
+    entity_docs = {n: d for n, d in entity_docs.items() if len(d) >= 2}
+    # edges: co-occurrence across docs (min 2 shared docs)
+    edge_count = collections.Counter()
+    edge_docs = collections.defaultdict(list)
+    for doc, ents in by_doc.items():
+        names = sorted(set(n for n, _ in ents))
+        for i in range(len(names)):
+            for j in range(i + 1, len(names)):
+                a, b = names[i], names[j]
+                edge_count[(a, b)] += 1
+                if doc not in edge_docs[(a, b)]:
+                    edge_docs[(a, b)].append(doc)
+    edges = [{'a': a, 'b': b, 'weight': edge_count[(a, b)], 'docs': edge_docs[(a, b)]}
+             for (a, b) in edge_count if edge_count[(a, b)] >= 2]
+    edges.sort(key=lambda e: -e['weight'])
+    nodes = [{'name': n, 'type': sorted(entity_types[n])[0],
+              'docs': entity_docs[n], 'doc_count': len(entity_docs[n])} for n in entity_docs]
+    nodes.sort(key=lambda n: -n['doc_count'])
+    out = {'nodes': nodes, 'edges': edges,
+           'model': 'inkling-2-mini',
+           'source': 'index/entities.jsonl (model-extracted, unverified)',
+           'generated': __import__('datetime').datetime.utcnow().isoformat() + 'Z'}
+    json.dump(out, open('/home/rich/usaid-docs/index/graph.json', 'w'), indent=2)
+    print(f'entities (>=2 docs): {len(nodes)}, edges: {len(edges)}')
+    print('top nodes:')
+    for n in nodes[:15]:
+        print(f'  {n["name"]}  ({n["type"]})  {n["doc_count"]} docs')
+    print('top edges:')
+    for e in edges[:10]:
+        print(f'  {e["a"]} <-> {e["b"]}  weight={e["weight"]} docs={len(e["docs"])}')
+
+def entity_query(name_substr, limit=20):
+    """Show entity node + its top co-occurring entities."""
+    import collections
+    ent_path = Path('/home/rich/usaid-docs/index/entities.jsonl')
+    by_doc = collections.defaultdict(list)
+    for line in ent_path.read_text().splitlines():
+        try:
+            rec = json.loads(line)
+        except Exception:
+            continue
+        by_doc[rec['file']].append(rec['entity'])
+    target = None
+    for doc, ents in by_doc.items():
+        for e in ents:
+            if name_substr.lower() in e:
+                target = e
+                break
+        if target:
+            break
+    if not target:
+        print('entity not found:', name_substr)
+        return
+    docs = [d for d, ents in by_doc.items() if target in ents]
+    print(f'entity: {target}  docs={len(docs)}')
+    co = collections.Counter()
+    for doc in docs:
+        for e in set(by_doc[doc]):
+            if e != target:
+                co[e] += 1
+    print('top co-occurring:')
+    for e, c in co.most_common(limit):
+        print(f'  {e}  x{c}')
+    print('docs:')
+    for d in docs[:30]:
+        print(f'  {d}')
+    print(f'  ({len(docs)} total)')
 
 if __name__ == '__main__':
     main()
