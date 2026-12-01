@@ -10,6 +10,23 @@ search, tagging/summaries, and cross-document entity/relationship analysis.
 - `tools/index.py` — extraction, search, tags, graph, entities
 - `tools/summarize.py` — model-written summaries + entity extraction
 
+## Web interface
+`web/` contains a self-contained interactive explorer (no build step):
+- `web/index.html` + `web/style.css` + `web/app.js` + `web/data/app.json`
+- Overview — totals, top entities, full textless (OCR-skipped) list
+- Documents — search/filter over summaries, tags, entities, excerpts
+- Graph — force-directed entity graph (drag to pan, wheel to zoom, click to focus,
+  filter by edge weight)
+- Links: `#documents`, `#graph`, `?doc=<file>`, `?node=<entity>`
+
+Serve it locally (no installs):
+`cd web && python3 -m http.server 8080` → http://127.0.0.1:8080/
+The data bundle (`web/data/app.json`, ~1 MB) is generated from
+`summaries_full.jsonl` + `entities_full.jsonl` + `graph.json` + SQLite FTS5
+and is committed to the repo, so the interface can be served from any static
+host or opened from `file://` (fetch of `data/app.json` may be blocked by
+browsers on `file://` — use the local server).
+
 ## Provenance discipline
 - Everything here is a live fetch (not a Wayback snapshot).
 - Anything that can't be fetched live is left out and noted, never faked.

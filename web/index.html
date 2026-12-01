@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>USAID Documents — interactive explorer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <span class="mark">◆</span>
+    <span>USAID Docs</span>
+    <span class="sub">interactive explorer · 248 docs · 1.1 GB</span>
+  </div>
+  <nav id="nav">
+    <button data-view="overview" class="navbtn active">Overview</button>
+    <button data-view="documents" class="navbtn">Documents</button>
+    <button data-view="graph" class="navbtn">Graph</button>
+  </nav>
+</header>
+
+<main>
+  <!-- overview -->
+  <section id="view-overview" class="view">
+    <div class="stat-grid" id="stat-grid"></div>
+    <div class="two-col">
+      <div class="panel">
+        <h3>Top entities</h3>
+        <ol id="top-entities" class="top-entities"></ol>
+      </div>
+      <div class="panel">
+        <h3>No-text PDFs (OCR skipped)</h3>
+        <p class="hint">42 scanned/image PDFs have no text layer — not OCR'd, not faked.</p>
+        <ul id="textless-list" class="textless"></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- documents -->
+  <section id="view-documents" class="view">
+    <div class="search-row">
+      <input id="doc-search" type="search" placeholder="Search title, tags, summary, filename…" autofocus>
+      <select id="context-filter">
+        <option value="">All contexts</option>
+        <option value="full-document">Full-document summary</option>
+        <option value="full-document-chunked">Chunked fallback</option>
+        <option value="excerpt-2000">Excerpt-2000</option>
+        <option value="none">No summary</option>
+      </select>
+      <button id="context-clear" class="ghost">Clear</button>
+    </div>
+    <div class="doc-layout">
+      <aside id="doc-list" class="doc-list"></aside>
+      <article id="doc-detail" class="doc-detail">
+        <div class="empty-state">Search or select a document to read its summary.</div>
+      </article>
+    </div>
+  </section>
+
+  <!-- graph -->
+  <section id="view-graph" class="view">
+    <div class="graph-layout">
+      <aside class="graph-side">
+        <input id="node-search" type="search" placeholder="Find an entity…">
+        <div class="graph-controls">
+          <label><input type="checkbox" id="edge-direct-toggle" checked> Show all edges</label>
+          <select id="edge-min">
+            <option value="2">Min weight 2</option>
+            <option value="5">Min weight 5</option>
+            <option value="10">Min weight 10</option>
+            <option value="20">Min weight 20</option>
+          </select>
+        </div>
+        <div id="graph-stats" class="graph-stats hint"></div>
+        <div id="node-detail" class="node-detail hint"></div>
+      </aside>
+      <div class="canvas-wrap">
+        <canvas id="graph-canvas"></canvas>
+        <div class="graph-hint hint">drag to pan · wheel to zoom · drag nodes · click a node to focus</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
