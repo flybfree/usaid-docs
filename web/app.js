@@ -100,9 +100,9 @@ function renderOverview() {
     <div class="stat"><div class="num">${s.entities}</div><div class="label">entities (≥2 docs)</div></div>
     <div class="stat"><div class="num">${s.edges}</div><div class="label">co-occurrence edges</div></div>
   `;
-  const nodes = [...DATA.graph.nodes].sort((a, b) => b.doc_count - a.doc_count).slice(0, 10);
+  const nodes = DATA.graph.nodes.map((n, i) => ({ ...n, index: i })).sort((a, b) => b.doc_count - a.doc_count).slice(0, 10);
   $('#top-entities').innerHTML = nodes.map(n => `
-    <li data-node-id="${n.id}">
+    <li data-node-id="${n.index}">
       <span class="ename">${esc(n.name)}</span>
       <span class="etype">${esc(n.type)}</span>
       <span class="edocs">${n.doc_count} docs</span>
@@ -207,8 +207,8 @@ function renderDocDetail(file) {
   }));
   $$('#doc-detail .entity').forEach(e => e.addEventListener('click', () => {
     const name = e.dataset.entity.toLowerCase();
-    const node = DATA.graph.nodes.find(n => n.name.toLowerCase() === name);
-    if (node) focusNode(node.id);
+    const idx = graphIndexByName.get(name);
+    if (idx !== undefined) focusNode(idx);
     showView('graph');
   }));
 }
@@ -217,7 +217,8 @@ function renderDocDetail(file) {
 let gInited = false;
 let gCanvas, gCtx, gW, gH;
 let gView = { x: 0, y: 0, scale: 1 };
-let gNodes = [];          // [{id,name,type,doc_count,x,y,vx,vy,fixed}]
+let graphIndexByName = new Map();   // lowercase name -> numeric index
+let gNodes = [];          // [{id,name,type,doc_count,x,y,vx,vy,fixed}]  (id === numeric index)
 let gEdges = [];          // [{source,target,weight,docs}]
 let gFocus = null;
 let gHover = null;
@@ -244,14 +245,15 @@ function initGraph() {
     gCtx.setTransform(devicePixelRatio, 0, 0, devicePixelRatio, 0, 0);
     gInited = true;
 
-    gNodes = DATA.graph.nodes.map(n => ({
-      id: n.id, name: n.name, type: n.type, doc_count: n.doc_count,
+    gNodes = DATA.graph.nodes.map((n, i) => ({
+      id: i, name: n.name, type: n.type, doc_count: n.doc_count,
       x: Math.random() * gW, y: Math.random() * gH,
       vx: 0, vy: 0, fixed: false,
     }));
     gEdges = DATA.graph.edges
       .filter(e => e.weight >= gMinWeight)
-      .map(e => ({ source: e.source, target: e.target, weight: e.weight, docs: e.docs }));
+      .map(e => ({ source: graphIndexByName.get((e.a || '').toLowerCase()), target: graphIndexByName.get((e.b || '').toLowerCase()), weight: e.weight, docs: e.docs }))
+      .filter(e => e.source !== undefined && e.target !== undefined);
 
     // initial layout: place on a circle, run iterations
     const cx = gW / 2, cy = gH / 2;
@@ -262,6 +264,7 @@ function initGraph() {
       n.y = cy + Math.sin(a) * r;
     });
     runLayout(420);
+    fitGraphView();
     attachGraphEvents();
     updateGraphStats();
     renderGraph();
@@ -319,9 +322,35 @@ function runLayout(iters) {
   }
 }
 
+function fitGraphView() {
+  if (!gNodes.length) return;
+  let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
+  for (const n of gNodes) {
+    if (n.x < minX) minX = n.x; if (n.x > maxX) maxX = n.x;
+    if (n.y < minY) minY = n.y; if (n.y > maxY) maxY = n.y;
+  }
+  const pad = 70;
+  const bw = Math.max(1, maxX - minX) + pad * 2;
+  const bh = Math.max(1, maxY - minY) + pad * 2;
+  const scale = Math.max(0.15, Math.min(3, Math.min(gW / bw, gH / bh)));
+  gView.scale = scale;
+  gView.x = gW / 2 - (minX + maxX) / 2 * scale;
+  gView.y = gH / 2 - (minY + maxY) / 2 * scale;
+}
+
+function resetGraph() {
+  gFocus = null; gHover = null;
+  for (const n of gNodes) n.fixed = false;
+  runLayout(300);
+  fitGraphView();
+  updateNodeDetail();
+  updateGraphStats();
+  renderGraph();
+}
+
 function updateGraphStats() {
   const vis = gEdges.length;
-  $('#graph-stats').textContent = `${gNodes.length} entities · ${vis} edges (min weight ${gMinWeight}) · ${gFocus ? 1 : 0} focused`;
+  $('#graph-stats').textContent = `${gNodes.length} entities · ${vis} edges (min weight ${gMinWeight}) · ${gFocus != null ? 1 : 0} focused`;
 }
 
 function focusNode(id) {
@@ -514,6 +543,7 @@ function attachGraphEvents() {
     renderGraph();
   }, { passive: false });
 
+  $('#graph-reset').addEventListener('click', () => resetGraph());
   $('#edge-direct-toggle').addEventListener('change', e => {
     gEdgeMode = e.target.checked ? 'all' : 'direct';
     renderGraph();
@@ -522,7 +552,8 @@ function attachGraphEvents() {
     gMinWeight = +e.target.value;
     gEdges = DATA.graph.edges
       .filter(ed => ed.weight >= gMinWeight)
-      .map(ed => ({ source: ed.source, target: ed.target, weight: ed.weight, docs: ed.docs }));
+      .map(ed => ({ source: graphIndexByName.get((ed.a || '').toLowerCase()), target: graphIndexByName.get((ed.b || '').toLowerCase()), weight: ed.weight, docs: ed.docs }))
+      .filter(ed => ed.source !== undefined && ed.target !== undefined);
     updateGraphStats();
     renderGraph();
   });
@@ -580,6 +611,7 @@ async function main() {
     const r = await fetch(DATA_URL);
     if (!r.ok) throw new Error('failed to load data: ' + r.status);
     DATA = await r.json();
+    graphIndexByName = new Map((DATA.graph.nodes || []).map((n, i) => [n.name.toLowerCase(), i]));
     wire();
     const h = location.hash.replace(/^#/, '').trim();
     const initial = ['overview','documents','graph'].includes(h) ? h : 'overview';
@@ -596,14 +628,13 @@ async function main() {
     }
     const nodeParam = params.get('node');
     if (nodeParam) {
-      const n = DATA.graph.nodes.find(x => x.name.toLowerCase() === nodeParam.toLowerCase());
-      if (n) {
+      const idx = graphIndexByName.get(nodeParam.toLowerCase());
+      if (idx !== undefined) {
         showView('graph');
-        focusNode(n.id);
+        focusNode(idx);
         const wrap = gCanvas.parentElement;
-        const r = gCanvas.getBoundingClientRect();
-        gView.x = wrap.clientWidth / 2 - gNodes[n.id].x * gView.scale;
-        gView.y = wrap.clientHeight / 2 - gNodes[n.id].y * gView.scale;
+        gView.x = wrap.clientWidth / 2 - gNodes[idx].x * gView.scale;
+        gView.y = wrap.clientHeight / 2 - gNodes[idx].y * gView.scale;
         renderGraph();
       }
     }
