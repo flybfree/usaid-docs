@@ -15,6 +15,29 @@ function esc(s) {
 }
 function fmtCount(n) { return n >= 1000 ? (n / 1000).toFixed(1) + 'k' : String(n); }
 
+
+/* ---------- PDF viewer ---------- */
+function pdfUrlFor(file) {
+  const base = String(file).replace(/^docs\//, '');
+  return 'docs/' + base;
+}
+function openPdf(file) {
+  const viewer = $('#pdf-viewer');
+  $('#pdf-title').textContent = shortName(file);
+  $('#pdf-iframe').src = pdfUrlFor(file);
+  viewer.classList.add('open');
+  viewer.setAttribute('aria-hidden', 'false');
+}
+function closePdf() {
+  $('#pdf-viewer').classList.remove('open');
+  $('#pdf-viewer').setAttribute('aria-hidden', 'true');
+  $('#pdf-iframe').src = 'about:blank';
+}
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closePdf(); });
+$('#pdf-close')?.addEventListener('click', closePdf);
+$('#pdf-back')?.addEventListener('click', closePdf);
+$('#pdf-viewer')?.addEventListener('click', e => { if (e.target === $('#pdf-viewer')) closePdf(); });
+
 /* ---------- routing ---------- */
 function showView(name) {
   view = name;
@@ -32,7 +55,7 @@ function renderOverview() {
   $('#stat-grid').innerHTML = `
     <div class="stat"><div class="num">${s.total_docs}</div><div class="label">documents</div></div>
     <div class="stat"><div class="num green">${s.docs_with_summary}</div><div class="label">summarized (of 248)</div></div>
-    <div class="stat"><div class="num warn">${s.textless_docs}</div><div class="label">textless (OCR skipped)</div></div>
+    <div class="stat"><div class="num warn">${s.textless_docs}</div><div class="label">textless (no text layer)</div></div>
     <div class="stat"><div class="num">${s.entities}</div><div class="label">entities (≥2 docs)</div></div>
     <div class="stat"><div class="num">${s.edges}</div><div class="label">co-occurrence edges</div></div>
   `;
@@ -48,9 +71,12 @@ function renderOverview() {
     showView('graph');
   }));
   const textless = DATA.docs.filter(d => d.textless).sort((a, b) => a.title.localeCompare(b.title));
-  $('#textless-list').innerHTML = textless.map(d => `
-    <li><span class="txt">${esc(shortName(d.file))}</span><span class="size">no text</span></li>
-  `).join('');
+  $('#textless-list').innerHTML = textless.length
+    ? textless.map(d => `
+    <li data-file="${esc(d.file)}" title="Open PDF"><span class="txt">${esc(shortName(d.file))}</span><span class="size">no text</span></li>
+  `).join('')
+    : '<li class="pdf-hint">None currently — all scanned PDFs have been OCR&#39;d.</li>';
+  $$('#textless-list li[data-file]').forEach(li => li.addEventListener('click', () => openPdf(li.dataset.file)));
 }
 
 function shortName(file) {
@@ -118,7 +144,7 @@ function renderDocDetail(file) {
   const ents = (d.entities || []).slice(0, 40).map(e =>
     `<button class="entity" data-entity="${esc(e.name)}"><span>${esc(e.name)}</span><span class="t">${esc(e.type)}</span></button>`).join('');
   $('#doc-detail').innerHTML = `
-    <h2>${esc(shortName(d.file))}</h2>
+    <h2>${esc(shortName(d.file))} ${d.file.toLowerCase().endsWith('.pdf') ? '<button id="pdf-open" class="pdf-open">⧉ Open PDF</button>' : ''}</h2>
     <div class="fpath">${esc(d.file)}</div>
     <div class="context-line">${ctxBadge}
       ${d.model ? `<span class="hint" style="margin:0">model: ${esc(d.model)}</span>` : ''}
@@ -131,6 +157,8 @@ function renderDocDetail(file) {
     ${(d.entities || []).length ? `<h4>Named entities (model-extracted, unverified)</h4><div class="entities">${ents}</div>` : ''}
     ${d.excerpt ? `<h4>Excerpt</h4><div class="excerpt">${esc(d.excerpt)}</div>` : ''}
   `;
+  const pdfBtn = $('#pdf-open');
+  if (pdfBtn) pdfBtn.addEventListener('click', () => openPdf(d.file));
   $$('#doc-detail .tag').forEach(t => t.addEventListener('click', () => {
     $('#doc-search').value = t.dataset.tag;
     docFilter.q = t.dataset.tag;

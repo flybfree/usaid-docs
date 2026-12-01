@@ -170,3 +170,35 @@ main { flex: 1; overflow: hidden; display: flex; flex-direction: column; }
   .graph-layout { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
   .graph-side { flex-direction: row; flex-wrap: wrap; overflow: visible; }
 }
+
+/* PDF viewer overlay */
+.pdf-viewer {
+  position: fixed; inset: 0; z-index: 100; display: none;
+  flex-direction: column; background: #000;
+}
+.pdf-viewer.open { display: flex; }
+.pdf-toolbar {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 8px 12px; background: var(--panel); border-bottom: 1px solid var(--border);
+  flex-shrink: 0;
+}
+.pdf-title {
+  flex: 1; min-width: 0; text-align: center; font-weight: 600; font-size: 13px;
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+.pdf-back, .pdf-close {
+  background: var(--panel-2); color: var(--text); border: 1px solid var(--border);
+  border-radius: 8px; padding: 6px 12px; cursor: pointer; font: inherit; font-size: 13px;
+}
+.pdf-back:hover, .pdf-close:hover { border-color: var(--accent); }
+.pdf-close { background: var(--danger); color: #fff; border-color: transparent; }
+.pdf-frame { flex: 1; width: 100%; border: 0; background: #e8e8e8; }
+.pdf-open {
+  background: var(--accent); color: #06101f; border: 0; border-radius: 8px;
+  padding: 6px 12px; font-weight: 700; cursor: pointer; font: inherit; font-size: 13px;
+}
+.pdf-open:hover { opacity: 0.85; }
+.textless li, .doc-item { cursor: pointer; }
+#textless-list li { padding: 6px 8px; border-radius: 6px; }
+#textless-list li:hover { background: var(--panel-2); }
+.pdf-hint { padding: 6px 8px; font-size: 11px; color: var(--muted); }

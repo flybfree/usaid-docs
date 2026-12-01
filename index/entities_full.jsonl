@@ -4835,3 +4835,678 @@
 {"file": "docs/fmi-engagement-content-a-aid-e40fd4113259.pdf", "entity": "islamic republic news agency", "type": "organization", "context": "full-document-chunked"}
 {"file": "docs/fmi-engagement-content-a-aid-e40fd4113259.pdf", "entity": "abna news agency", "type": "organization", "context": "full-document-chunked"}
 {"file": "docs/fmi-engagement-content-a-aid-e40fd4113259.pdf", "entity": "yemen press agency", "type": "organization", "context": "full-document-chunked"}
+{"file": "docs/acan-bankrolling-bigotry-in-germany-5a51327c1df4.pdf", "entity": "danny rogers", "type": "person"}
+{"file": "docs/acan-bankrolling-bigotry-in-germany-5a51327c1df4.pdf", "entity": "global disinformation index", "type": "organization"}
+{"file": "docs/acan-bankrolling-bigotry-in-germany-5a51327c1df4.pdf", "entity": "isd", "type": "organization"}
+{"file": "docs/acan-bankrolling-bigotry-in-germany-5a51327c1df4.pdf", "entity": "germany", "type": "place"}
+{"file": "docs/acan-bankrolling-bigotry-in-germany-5a51327c1df4.pdf", "entity": "bankrolling bigotry", "type": "program"}
+{"file": "docs/acan-bankrolling-bigotry-in-germany-5a51327c1df4.pdf", "entity": "the business of hate", "type": "program"}
+{"file": "docs/aeo-information-disorder-complete-presentation-updated-for-nov-9-and-15-2021-sanitized-a165377c9b2a.pdf", "entity": "michael buehler", "type": "person"}
+{"file": "docs/aeo-information-disorder-complete-presentation-updated-for-nov-9-and-15-2021-sanitized-a165377c9b2a.pdf", "entity": "edward schatz", "type": "person"}
+{"file": "docs/aeo-information-disorder-complete-presentation-updated-for-nov-9-and-15-2021-sanitized-a165377c9b2a.pdf", "entity": "sameen a mohsin ali", "type": "person"}
+{"file": "docs/aeo-information-disorder-complete-presentation-updated-for-nov-9-and-15-2021-sanitized-a165377c9b2a.pdf", "entity": "christopher greene", "type": "person"}
+{"file": "docs/aeo-information-disorder-complete-presentation-updated-for-nov-9-and-15-2021-sanitized-a165377c9b2a.pdf", "entity": "janjira sombatpoonsiri", "type": "person"}
+{"file": "docs/aeo-information-disorder-complete-presentation-updated-for-nov-9-and-15-2021-sanitized-a165377c9b2a.pdf", "entity": "ganyapak pin thanesnant", "type": "person"}
+{"file": "docs/aeo-information-disorder-complete-presentation-updated-for-nov-9-and-15-2021-sanitized-a165377c9b2a.pdf", "entity": "liesl kim", "type": "person"}
+{"file": "docs/aeo-information-disorder-complete-presentation-updated-for-nov-9-and-15-2021-sanitized-a165377c9b2a.pdf", "entity": "bakiyev", "type": "person"}
+{"file": "docs/aeo-information-disorder-complete-presentation-updated-for-nov-9-and-15-2021-sanitized-a165377c9b2a.pdf", "entity": "jeenbekov", "type": "person"}
+{"file": "docs/aeo-information-disorder-complete-presentation-updated-for-nov-9-and-15-2021-sanitized-a165377c9b2a.pdf", "entity": "dalton", "type": "person"}
+{"file": "docs/aeo-information-disorder-complete-presentation-updated-for-nov-9-and-15-2021-sanitized-a165377c9b2a.pdf", "entity": "ong", "type": "person"}
+{"file": "docs/aeo-information-disorder-complete-presentation-updated-for-nov-9-and-15-2021-sanitized-a165377c9b2a.pdf", "entity": "united states agency for international development", "type": "organization"}
+{"file": "docs/aeo-information-disorder-complete-presentation-updated-for-nov-9-and-15-2021-sanitized-a165377c9b2a.pdf", "entity": "usaid", "type": "organization"}
+{"file": "docs/aeo-information-disorder-complete-presentation-updated-for-nov-9-and-15-2021-sanitized-a165377c9b2a.pdf", "entity": "integra government services international llc", "type": "organization"}
+{"file": "docs/aeo-information-disorder-complete-presentation-updated-for-nov-9-and-15-2021-sanitized-a165377c9b2a.pdf", "entity": "usaid asia bureau", "type": "organization"}
+{"file": "docs/aeo-information-disorder-complete-presentation-updated-for-nov-9-and-15-2021-sanitized-a165377c9b2a.pdf", "entity": "usaid asia missions", "type": "organization"}
+{"file": "docs/aeo-information-disorder-complete-presentation-updated-for-nov-9-and-15-2021-sanitized-a165377c9b2a.pdf", "entity": "south asia fact check", "type": "organization"}
+{"file": "docs/aeo-information-disorder-complete-presentation-updated-for-nov-9-and-15-2021-sanitized-a165377c9b2a.pdf", "entity": "nepal fact check", "type": "organization"}
+{"file": "docs/aeo-information-disorder-complete-presentation-updated-for-nov-9-and-15-2021-sanitized-a165377c9b2a.pdf", "entity": "center for media research", "type": "organization"}
+{"file": "docs/aeo-information-disorder-complete-presentation-updated-for-nov-9-and-15-2021-sanitized-a165377c9b2a.pdf", "entity": "media action nepal", "type": "organization"}
+{"file": "docs/aeo-information-disorder-complete-presentation-updated-for-nov-9-and-15-2021-sanitized-a165377c9b2a.pdf", "entity": "freedom forum", "type": "organization"}
+{"file": "docs/aeo-information-disorder-complete-presentation-updated-for-nov-9-and-15-2021-sanitized-a165377c9b2a.pdf", "entity": "martin chauthari", "type": "organization"}
+{"file": "docs/aeo-information-disorder-complete-presentation-updated-for-nov-9-and-15-2021-sanitized-a165377c9b2a.pdf", "entity": "electoral commission", "type": "organization"}
+{"file": "docs/aeo-information-disorder-complete-presentation-updated-for-nov-9-and-15-2021-sanitized-a165377c9b2a.pdf", "entity": "mcc", "type": "organization"}
+{"file": "docs/aeo-information-disorder-complete-presentation-updated-for-nov-9-and-15-2021-sanitized-a165377c9b2a.pdf", "entity": "gsma", "type": "organization"}
+{"file": "docs/aeo-information-disorder-complete-presentation-updated-for-nov-9-and-15-2021-sanitized-a165377c9b2a.pdf", "entity": "digicel", "type": "organization"}
+{"file": "docs/aeo-information-disorder-complete-presentation-updated-for-nov-9-and-15-2021-sanitized-a165377c9b2a.pdf", "entity": "asia emerging opportunities project", "type": "program"}
+{"file": "docs/aeo-information-disorder-complete-presentation-updated-for-nov-9-and-15-2021-sanitized-a165377c9b2a.pdf", "entity": "aeo", "type": "program"}
+{"file": "docs/aeo-information-disorder-complete-presentation-updated-for-nov-9-and-15-2021-sanitized-a165377c9b2a.pdf", "entity": "asia and pacific", "type": "place"}
+{"file": "docs/aeo-information-disorder-complete-presentation-updated-for-nov-9-and-15-2021-sanitized-a165377c9b2a.pdf", "entity": "kyrgyz republic", "type": "place"}
+{"file": "docs/aeo-information-disorder-complete-presentation-updated-for-nov-9-and-15-2021-sanitized-a165377c9b2a.pdf", "entity": "nepal", "type": "place"}
+{"file": "docs/aeo-information-disorder-complete-presentation-updated-for-nov-9-and-15-2021-sanitized-a165377c9b2a.pdf", "entity": "papua new guinea", "type": "place"}
+{"file": "docs/aeo-information-disorder-complete-presentation-updated-for-nov-9-and-15-2021-sanitized-a165377c9b2a.pdf", "entity": "thailand", "type": "place"}
+{"file": "docs/aeo-information-disorder-complete-presentation-updated-for-nov-9-and-15-2021-sanitized-a165377c9b2a.pdf", "entity": "russia", "type": "place"}
+{"file": "docs/aeo-information-disorder-complete-presentation-updated-for-nov-9-and-15-2021-sanitized-a165377c9b2a.pdf", "entity": "china", "type": "place"}
+{"file": "docs/aeo-information-disorder-complete-presentation-updated-for-nov-9-and-15-2021-sanitized-a165377c9b2a.pdf", "entity": "india", "type": "place"}
+{"file": "docs/aeo-information-disorder-complete-presentation-updated-for-nov-9-and-15-2021-sanitized-a165377c9b2a.pdf", "entity": "united states", "type": "place"}
+{"file": "docs/aeo-information-disorder-complete-presentation-updated-for-nov-9-and-15-2021-sanitized-a165377c9b2a.pdf", "entity": "social media", "type": "technology"}
+{"file": "docs/aeo-information-disorder-complete-presentation-updated-for-nov-9-and-15-2021-sanitized-a165377c9b2a.pdf", "entity": "internet", "type": "technology"}
+{"file": "docs/aeo-information-disorder-complete-presentation-updated-for-nov-9-and-15-2021-sanitized-a165377c9b2a.pdf", "entity": "facebook", "type": "technology"}
+{"file": "docs/aeo-information-disorder-complete-presentation-updated-for-nov-9-and-15-2021-sanitized-a165377c9b2a.pdf", "entity": "twitter", "type": "technology"}
+{"file": "docs/aeo-information-disorder-complete-presentation-updated-for-nov-9-and-15-2021-sanitized-a165377c9b2a.pdf", "entity": "telegram", "type": "technology"}
+{"file": "docs/aeo-information-disorder-complete-presentation-updated-for-nov-9-and-15-2021-sanitized-a165377c9b2a.pdf", "entity": "whatsapp", "type": "technology"}
+{"file": "docs/aeo-information-disorder-complete-presentation-updated-for-nov-9-and-15-2021-sanitized-a165377c9b2a.pdf", "entity": "crowdtangle", "type": "technology"}
+{"file": "docs/connecting-on-northern-triangle-426f59a4d932.pdf", "entity": "colin thomasjensen", "type": "person"}
+{"file": "docs/connecting-on-northern-triangle-426f59a4d932.pdf", "entity": "michael camilleri", "type": "person"}
+{"file": "docs/connecting-on-northern-triangle-426f59a4d932.pdf", "entity": "brian rice", "type": "person"}
+{"file": "docs/connecting-on-northern-triangle-426f59a4d932.pdf", "entity": "shaarik zafar", "type": "person"}
+{"file": "docs/connecting-on-northern-triangle-426f59a4d932.pdf", "entity": "meta", "type": "organization"}
+{"file": "docs/connecting-on-northern-triangle-426f59a4d932.pdf", "entity": "northern triangle", "type": "place"}
+{"file": "docs/connecting-on-northern-triangle-426f59a4d932.pdf", "entity": "usaid", "type": "organization"}
+{"file": "docs/digital-development-briefer-for-deputy-administrator-coleman-13ff6ce18909.pdf", "entity": "christopher burns", "type": "person"}
+{"file": "docs/digital-development-briefer-for-deputy-administrator-coleman-13ff6ce18909.pdf", "entity": "coleman", "type": "person"}
+{"file": "docs/digital-development-briefer-for-deputy-administrator-coleman-13ff6ce18909.pdf", "entity": "usaid", "type": "organization"}
+{"file": "docs/digital-development-briefer-for-deputy-administrator-coleman-13ff6ce18909.pdf", "entity": "innovation technology research hub", "type": "organization"}
+{"file": "docs/digital-development-briefer-for-deputy-administrator-coleman-13ff6ce18909.pdf", "entity": "development democracy and innovation bureau", "type": "organization"}
+{"file": "docs/digital-development-briefer-for-deputy-administrator-coleman-13ff6ce18909.pdf", "entity": "ddi itr technology", "type": "organization"}
+{"file": "docs/digital-development-briefer-for-deputy-administrator-coleman-13ff6ce18909.pdf", "entity": "google vault", "type": "technology"}
+{"file": "docs/digital-development-briefer-for-deputy-administrator-coleman-13ff6ce18909.pdf", "entity": "washington dc", "type": "place"}
+{"file": "docs/digital-threats-to-civic-space-a43c141b80b2.pdf", "entity": "carnegie endowment for international peace", "type": "organization"}
+{"file": "docs/digital-threats-to-civic-space-a43c141b80b2.pdf", "entity": "university of oxford", "type": "organization"}
+{"file": "docs/digital-threats-to-civic-space-a43c141b80b2.pdf", "entity": "samantha bradshaw", "type": "person"}
+{"file": "docs/digital-threats-to-civic-space-a43c141b80b2.pdf", "entity": "philip n howard", "type": "person"}
+{"file": "docs/digital-threats-to-civic-space-a43c141b80b2.pdf", "entity": "freedom house", "type": "organization"}
+{"file": "docs/digital-threats-to-civic-space-a43c141b80b2.pdf", "entity": "freedom on the net", "type": "program"}
+{"file": "docs/digital-threats-to-civic-space-a43c141b80b2.pdf", "entity": "global inventory of organised social media manipulation", "type": "program"}
+{"file": "docs/digital-threats-to-civic-space-a43c141b80b2.pdf", "entity": "global expansion of ai surveillance", "type": "program"}
+{"file": "docs/digital-threats-to-civic-space-a43c141b80b2.pdf", "entity": "global disinformation order", "type": "program"}
+{"file": "docs/digital-threats-to-civic-space-a43c141b80b2.pdf", "entity": "ai", "type": "technology"}
+{"file": "docs/digital-threats-to-civic-space-a43c141b80b2.pdf", "entity": "facial recognition", "type": "technology"}
+{"file": "docs/digital-threats-to-civic-space-a43c141b80b2.pdf", "entity": "smart policing", "type": "technology"}
+{"file": "docs/digital-threats-to-civic-space-a43c141b80b2.pdf", "entity": "computational propaganda", "type": "technology"}
+{"file": "docs/digital-threats-to-civic-space-a43c141b80b2.pdf", "entity": "facebook", "type": "technology"}
+{"file": "docs/digital-threats-to-civic-space-a43c141b80b2.pdf", "entity": "twitter", "type": "technology"}
+{"file": "docs/digital-threats-to-civic-space-a43c141b80b2.pdf", "entity": "internet research agency", "type": "organization"}
+{"file": "docs/digital-threats-to-civic-space-a43c141b80b2.pdf", "entity": "ak party", "type": "organization"}
+{"file": "docs/digital-threats-to-civic-space-a43c141b80b2.pdf", "entity": "rodrigo duterte", "type": "person"}
+{"file": "docs/digital-threats-to-civic-space-a43c141b80b2.pdf", "entity": "ukraine", "type": "place"}
+{"file": "docs/digital-threats-to-civic-space-a43c141b80b2.pdf", "entity": "indonesia", "type": "place"}
+{"file": "docs/digital-threats-to-civic-space-a43c141b80b2.pdf", "entity": "brazil", "type": "place"}
+{"file": "docs/digital-threats-to-civic-space-a43c141b80b2.pdf", "entity": "philippines", "type": "place"}
+{"file": "docs/digital-threats-to-civic-space-a43c141b80b2.pdf", "entity": "turkey", "type": "place"}
+{"file": "docs/digital-threats-to-civic-space-a43c141b80b2.pdf", "entity": "russia", "type": "place"}
+{"file": "docs/digital-threats-to-civic-space-a43c141b80b2.pdf", "entity": "mexico", "type": "place"}
+{"file": "docs/digital-threats-to-civic-space-a43c141b80b2.pdf", "entity": "public education and media literacy", "type": "program"}
+{"file": "docs/digital-threats-to-civic-space-a43c141b80b2.pdf", "entity": "tech platform accountability", "type": "program"}
+{"file": "docs/digital-threats-to-civic-space-a43c141b80b2.pdf", "entity": "digital regulation and freedom of expression", "type": "program"}
+{"file": "docs/digital-threats-to-civic-space-a43c141b80b2.pdf", "entity": "digital security training for activists", "type": "program"}
+{"file": "docs/disinformation-survey-ideas-e67eadc00a39.pdf", "entity": "usaid", "type": "organization"}
+{"file": "docs/final-democracy-anticorruption-backsliding-opportunities-session-md-conference-3029295af423.pdf", "entity": "johnny walsh", "type": "person"}
+{"file": "docs/final-democracy-anticorruption-backsliding-opportunities-session-md-conference-3029295af423.pdf", "entity": "shannon green", "type": "person"}
+{"file": "docs/final-democracy-anticorruption-backsliding-opportunities-session-md-conference-3029295af423.pdf", "entity": "vera zakem", "type": "person"}
+{"file": "docs/final-democracy-anticorruption-backsliding-opportunities-session-md-conference-3029295af423.pdf", "entity": "melissa brown", "type": "person"}
+{"file": "docs/final-democracy-anticorruption-backsliding-opportunities-session-md-conference-3029295af423.pdf", "entity": "laura pavlovic", "type": "person"}
+{"file": "docs/final-democracy-anticorruption-backsliding-opportunities-session-md-conference-3029295af423.pdf", "entity": "usaid", "type": "organization"}
+{"file": "docs/final-democracy-anticorruption-backsliding-opportunities-session-md-conference-3029295af423.pdf", "entity": "anticorruption task force", "type": "organization"}
+{"file": "docs/final-democracy-anticorruption-backsliding-opportunities-session-md-conference-3029295af423.pdf", "entity": "drg bureau", "type": "organization"}
+{"file": "docs/final-democracy-anticorruption-backsliding-opportunities-session-md-conference-3029295af423.pdf", "entity": "information resilience council", "type": "organization"}
+{"file": "docs/final-democracy-anticorruption-backsliding-opportunities-session-md-conference-3029295af423.pdf", "entity": "presidential initiative for democratic renewal", "type": "program"}
+{"file": "docs/final-democracy-anticorruption-backsliding-opportunities-session-md-conference-3029295af423.pdf", "entity": "summit for democracy", "type": "program"}
+{"file": "docs/final-democracy-anticorruption-backsliding-opportunities-session-md-conference-3029295af423.pdf", "entity": "bright spots initiative", "type": "program"}
+{"file": "docs/final-democracy-anticorruption-backsliding-opportunities-session-md-conference-3029295af423.pdf", "entity": "united states strategy on countering corruption", "type": "program"}
+{"file": "docs/final-democracy-anticorruption-backsliding-opportunities-session-md-conference-3029295af423.pdf", "entity": "brazil", "type": "place"}
+{"file": "docs/final-democracy-anticorruption-backsliding-opportunities-session-md-conference-3029295af423.pdf", "entity": "india", "type": "place"}
+{"file": "docs/final-democracy-anticorruption-backsliding-opportunities-session-md-conference-3029295af423.pdf", "entity": "el salvador", "type": "place"}
+{"file": "docs/final-democracy-anticorruption-backsliding-opportunities-session-md-conference-3029295af423.pdf", "entity": "hungary", "type": "place"}
+{"file": "docs/final-democracy-anticorruption-backsliding-opportunities-session-md-conference-3029295af423.pdf", "entity": "washington", "type": "place"}
+{"file": "docs/final-democracy-anticorruption-backsliding-opportunities-session-md-conference-3029295af423.pdf", "entity": "united states", "type": "place"}
+{"file": "docs/final-democracy-anticorruption-backsliding-opportunities-session-md-conference-3029295af423.pdf", "entity": "cybersecurity", "type": "technology"}
+{"file": "docs/final-democracy-anticorruption-backsliding-opportunities-session-md-conference-3029295af423.pdf", "entity": "social media analytics", "type": "technology"}
+{"file": "docs/final-democracy-anticorruption-backsliding-opportunities-session-md-conference-3029295af423.pdf", "entity": "media analytics", "type": "technology"}
+{"file": "docs/fwd-request-for-meeting-between-youtube-ceo-susan-wojcicki-and-administrator-power-9f02a73954e3.pdf", "entity": "susan wojcik", "type": "person"}
+{"file": "docs/fwd-request-for-meeting-between-youtube-ceo-susan-wojcicki-and-administrator-power-9f02a73954e3.pdf", "entity": "administrator power", "type": "person"}
+{"file": "docs/fwd-request-for-meeting-between-youtube-ceo-susan-wojcicki-and-administrator-power-9f02a73954e3.pdf", "entity": "keith mincy", "type": "person"}
+{"file": "docs/fwd-request-for-meeting-between-youtube-ceo-susan-wojcicki-and-administrator-power-9f02a73954e3.pdf", "entity": "nimene nah", "type": "person"}
+{"file": "docs/fwd-request-for-meeting-between-youtube-ceo-susan-wojcicki-and-administrator-power-9f02a73954e3.pdf", "entity": "sofia rodriguez", "type": "person"}
+{"file": "docs/fwd-request-for-meeting-between-youtube-ceo-susan-wojcicki-and-administrator-power-9f02a73954e3.pdf", "entity": "kylie wilson", "type": "person"}
+{"file": "docs/fwd-request-for-meeting-between-youtube-ceo-susan-wojcicki-and-administrator-power-9f02a73954e3.pdf", "entity": "nikole burroughs", "type": "person"}
+{"file": "docs/fwd-request-for-meeting-between-youtube-ceo-susan-wojcicki-and-administrator-power-9f02a73954e3.pdf", "entity": "josh blumenfeld", "type": "person"}
+{"file": "docs/fwd-request-for-meeting-between-youtube-ceo-susan-wojcicki-and-administrator-power-9f02a73954e3.pdf", "entity": "colin thomas jensen", "type": "person"}
+{"file": "docs/fwd-request-for-meeting-between-youtube-ceo-susan-wojcicki-and-administrator-power-9f02a73954e3.pdf", "entity": "sophia lalani", "type": "person"}
+{"file": "docs/fwd-request-for-meeting-between-youtube-ceo-susan-wojcicki-and-administrator-power-9f02a73954e3.pdf", "entity": "usaid", "type": "organization"}
+{"file": "docs/fwd-request-for-meeting-between-youtube-ceo-susan-wojcicki-and-administrator-power-9f02a73954e3.pdf", "entity": "youtube", "type": "organization"}
+{"file": "docs/fwd-request-for-meeting-between-youtube-ceo-susan-wojcicki-and-administrator-power-9f02a73954e3.pdf", "entity": "google", "type": "organization"}
+{"file": "docs/fwd-request-for-meeting-between-youtube-ceo-susan-wojcicki-and-administrator-power-9f02a73954e3.pdf", "entity": "bureau for development democracy and innovation", "type": "organization"}
+{"file": "docs/fwd-request-for-meeting-between-youtube-ceo-susan-wojcicki-and-administrator-power-9f02a73954e3.pdf", "entity": "center of excellence on democracy human rights and governance", "type": "organization"}
+{"file": "docs/fwd-request-for-meeting-between-youtube-ceo-susan-wojcicki-and-administrator-power-9f02a73954e3.pdf", "entity": "office of the administrator", "type": "organization"}
+{"file": "docs/fwd-request-for-meeting-between-youtube-ceo-susan-wojcicki-and-administrator-power-9f02a73954e3.pdf", "entity": "wwc global", "type": "organization"}
+{"file": "docs/fwd-request-for-meeting-between-youtube-ceo-susan-wojcicki-and-administrator-power-9f02a73954e3.pdf", "entity": "apprio inc", "type": "organization"}
+{"file": "docs/fwd-request-for-meeting-between-youtube-ceo-susan-wojcicki-and-administrator-power-9f02a73954e3.pdf", "entity": "washington dc", "type": "place"}
+{"file": "docs/fwd-request-for-meeting-between-youtube-ceo-susan-wojcicki-and-administrator-power-9f02a73954e3.pdf", "entity": "adwords", "type": "technology"}
+{"file": "docs/fwd-request-for-meeting-between-youtube-ceo-susan-wojcicki-and-administrator-power-9f02a73954e3.pdf", "entity": "adsense", "type": "technology"}
+{"file": "docs/fwd-request-for-meeting-between-youtube-ceo-susan-wojcicki-and-administrator-power-9f02a73954e3.pdf", "entity": "doubleclick", "type": "technology"}
+{"file": "docs/fwd-request-for-meeting-between-youtube-ceo-susan-wojcicki-and-administrator-power-9f02a73954e3.pdf", "entity": "google analytics", "type": "technology"}
+{"file": "docs/fwd-request-for-meeting-between-youtube-ceo-susan-wojcicki-and-administrator-power-9f02a73954e3.pdf", "entity": "google images", "type": "technology"}
+{"file": "docs/fwd-request-for-meeting-between-youtube-ceo-susan-wojcicki-and-administrator-power-9f02a73954e3.pdf", "entity": "google books", "type": "technology"}
+{"file": "docs/fwd-thank-you-and-info-on-brazil-misinfo-d1239adc435d.pdf", "entity": "johnny walsh", "type": "person"}
+{"file": "docs/fwd-thank-you-and-info-on-brazil-misinfo-d1239adc435d.pdf", "entity": "carrie mitchell", "type": "person"}
+{"file": "docs/fwd-thank-you-and-info-on-brazil-misinfo-d1239adc435d.pdf", "entity": "diana parzik", "type": "person"}
+{"file": "docs/fwd-thank-you-and-info-on-brazil-misinfo-d1239adc435d.pdf", "entity": "joshua machleder", "type": "person"}
+{"file": "docs/fwd-thank-you-and-info-on-brazil-misinfo-d1239adc435d.pdf", "entity": "lorri anne meils", "type": "person"}
+{"file": "docs/fwd-thank-you-and-info-on-brazil-misinfo-d1239adc435d.pdf", "entity": "meral karan", "type": "person"}
+{"file": "docs/fwd-thank-you-and-info-on-brazil-misinfo-d1239adc435d.pdf", "entity": "josh blumenfeld", "type": "person"}
+{"file": "docs/fwd-thank-you-and-info-on-brazil-misinfo-d1239adc435d.pdf", "entity": "sophia lalani", "type": "person"}
+{"file": "docs/fwd-thank-you-and-info-on-brazil-misinfo-d1239adc435d.pdf", "entity": "colin thomasjensen", "type": "person"}
+{"file": "docs/fwd-thank-you-and-info-on-brazil-misinfo-d1239adc435d.pdf", "entity": "nikole burroughs", "type": "person"}
+{"file": "docs/fwd-thank-you-and-info-on-brazil-misinfo-d1239adc435d.pdf", "entity": "escobari", "type": "person"}
+{"file": "docs/fwd-thank-you-and-info-on-brazil-misinfo-d1239adc435d.pdf", "entity": "usaid", "type": "organization"}
+{"file": "docs/fwd-thank-you-and-info-on-brazil-misinfo-d1239adc435d.pdf", "entity": "google", "type": "organization"}
+{"file": "docs/fwd-thank-you-and-info-on-brazil-misinfo-d1239adc435d.pdf", "entity": "youtube", "type": "technology"}
+{"file": "docs/fwd-thank-you-and-info-on-brazil-misinfo-d1239adc435d.pdf", "entity": "twitter", "type": "technology"}
+{"file": "docs/fwd-thank-you-and-info-on-brazil-misinfo-d1239adc435d.pdf", "entity": "brazil", "type": "place"}
+{"file": "docs/fwd-thank-you-and-info-on-brazil-misinfo-d1239adc435d.pdf", "entity": "fta", "type": "program"}
+{"file": "docs/invitation-usaid-meta-re-trusted-partners-and-ukraine-thu-mar-31-2022-3-30pm-4-30pm-ast-12e594ae7e63.pdf", "entity": "usaid", "type": "organization"}
+{"file": "docs/invitation-usaid-meta-re-trusted-partners-and-ukraine-thu-mar-31-2022-3-30pm-4-30pm-ast-12e594ae7e63.pdf", "entity": "meta", "type": "organization"}
+{"file": "docs/invitation-usaid-meta-re-trusted-partners-and-ukraine-thu-mar-31-2022-3-30pm-4-30pm-ast-12e594ae7e63.pdf", "entity": "trusted partners and ukraine", "type": "program"}
+{"file": "docs/invitation-usaid-meta-re-trusted-partners-and-ukraine-thu-mar-31-2022-3-30pm-4-30pm-ast-12e594ae7e63.pdf", "entity": "fariba yassaee", "type": "person"}
+{"file": "docs/invitation-usaid-meta-re-trusted-partners-and-ukraine-thu-mar-31-2022-3-30pm-4-30pm-ast-12e594ae7e63.pdf", "entity": "lain levine", "type": "person"}
+{"file": "docs/invitation-usaid-meta-re-trusted-partners-and-ukraine-thu-mar-31-2022-3-30pm-4-30pm-ast-12e594ae7e63.pdf", "entity": "brian rice", "type": "person"}
+{"file": "docs/invitation-usaid-meta-re-trusted-partners-and-ukraine-thu-mar-31-2022-3-30pm-4-30pm-ast-12e594ae7e63.pdf", "entity": "sandra luff", "type": "person"}
+{"file": "docs/invitation-usaid-meta-re-trusted-partners-and-ukraine-thu-mar-31-2022-3-30pm-4-30pm-ast-12e594ae7e63.pdf", "entity": "catherine eng", "type": "person"}
+{"file": "docs/invitation-usaid-meta-re-trusted-partners-and-ukraine-thu-mar-31-2022-3-30pm-4-30pm-ast-12e594ae7e63.pdf", "entity": "alex warofka", "type": "person"}
+{"file": "docs/invitation-usaid-meta-re-trusted-partners-and-ukraine-thu-mar-31-2022-3-30pm-4-30pm-ast-12e594ae7e63.pdf", "entity": "jeanne elone", "type": "person"}
+{"file": "docs/invitation-usaid-meta-re-trusted-partners-and-ukraine-thu-mar-31-2022-3-30pm-4-30pm-ast-12e594ae7e63.pdf", "entity": "miranda sissons", "type": "person"}
+{"file": "docs/invitation-usaid-meta-re-trusted-partners-and-ukraine-thu-mar-31-2022-3-30pm-4-30pm-ast-12e594ae7e63.pdf", "entity": "felicia agyeiwaa", "type": "person"}
+{"file": "docs/invitation-usaid-meta-re-trusted-partners-and-ukraine-thu-mar-31-2022-3-30pm-4-30pm-ast-12e594ae7e63.pdf", "entity": "oath of office space", "type": "place"}
+{"file": "docs/invitation-usaid-meta-re-trusted-partners-and-ukraine-thu-mar-31-2022-3-30pm-4-30pm-ast-12e594ae7e63.pdf", "entity": "alicia and jay", "type": "place"}
+{"file": "docs/invitation-usaid-meta-re-trusted-partners-and-ukraine-thu-mar-31-2022-3-30pm-4-30pm-ast-12e594ae7e63.pdf", "entity": "anime was a mistake", "type": "place"}
+{"file": "docs/invitation-usaid-meta-re-trusted-partners-and-ukraine-thu-mar-31-2022-3-30pm-4-30pm-ast-12e594ae7e63.pdf", "entity": "puerto rico", "type": "place"}
+{"file": "docs/invitation-usaid-meta-re-trusted-partners-and-ukraine-thu-mar-31-2022-3-30pm-4-30pm-ast-12e594ae7e63.pdf", "entity": "zoom", "type": "technology"}
+{"file": "docs/invitation-usaid-meta-re-trusted-partners-and-ukraine-thu-mar-31-2022-3-30pm-4-30pm-ast-12e594ae7e63.pdf", "entity": "google calendar", "type": "technology"}
+{"file": "docs/meeting-with-daniel-rogers-disinfo-index-ce473f144f23.pdf", "entity": "daniel rogers", "type": "person"}
+{"file": "docs/meeting-with-daniel-rogers-disinfo-index-ce473f144f23.pdf", "entity": "meral karan", "type": "person"}
+{"file": "docs/meeting-with-daniel-rogers-disinfo-index-ce473f144f23.pdf", "entity": "daniel stolkowski", "type": "person"}
+{"file": "docs/meeting-with-daniel-rogers-disinfo-index-ce473f144f23.pdf", "entity": "diana parzi", "type": "person"}
+{"file": "docs/meeting-with-daniel-rogers-disinfo-index-ce473f144f23.pdf", "entity": "susan abbott", "type": "person"}
+{"file": "docs/meeting-with-daniel-rogers-disinfo-index-ce473f144f23.pdf", "entity": "disinformation index", "type": "organization"}
+{"file": "docs/meeting-with-daniel-rogers-disinfo-index-ce473f144f23.pdf", "entity": "us agency for international development", "type": "organization"}
+{"file": "docs/meeting-with-daniel-rogers-disinfo-index-ce473f144f23.pdf", "entity": "center for democracy human rights and governance", "type": "organization"}
+{"file": "docs/meeting-with-daniel-rogers-disinfo-index-ce473f144f23.pdf", "entity": "democratic resilience and innovation team", "type": "program"}
+{"file": "docs/meeting-with-daniel-rogers-disinfo-index-ce473f144f23.pdf", "entity": "google vault", "type": "technology"}
+{"file": "docs/meta-speech-integrity-session-slides-81b05a94da3d.pdf", "entity": "claudia calderon solis", "type": "person"}
+{"file": "docs/meta-speech-integrity-session-slides-81b05a94da3d.pdf", "entity": "brian m straight", "type": "person"}
+{"file": "docs/meta-speech-integrity-session-slides-81b05a94da3d.pdf", "entity": "kristen t ritenhouse", "type": "person"}
+{"file": "docs/meta-speech-integrity-session-slides-81b05a94da3d.pdf", "entity": "marta m aparicio", "type": "person"}
+{"file": "docs/meta-speech-integrity-session-slides-81b05a94da3d.pdf", "entity": "ledy c", "type": "person"}
+{"file": "docs/meta-speech-integrity-session-slides-81b05a94da3d.pdf", "entity": "hector medrano", "type": "person"}
+{"file": "docs/meta-speech-integrity-session-slides-81b05a94da3d.pdf", "entity": "alejandra m lainez", "type": "person"}
+{"file": "docs/meta-speech-integrity-session-slides-81b05a94da3d.pdf", "entity": "karla w soto", "type": "person"}
+{"file": "docs/meta-speech-integrity-session-slides-81b05a94da3d.pdf", "entity": "eva e ajardo", "type": "person"}
+{"file": "docs/meta-speech-integrity-session-slides-81b05a94da3d.pdf", "entity": "lidia zelaya", "type": "person"}
+{"file": "docs/meta-speech-integrity-session-slides-81b05a94da3d.pdf", "entity": "meta", "type": "organization"}
+{"file": "docs/meta-speech-integrity-session-slides-81b05a94da3d.pdf", "entity": "usaid", "type": "organization"}
+{"file": "docs/meta-speech-integrity-session-slides-81b05a94da3d.pdf", "entity": "usaid honduras", "type": "organization"}
+{"file": "docs/meta-speech-integrity-session-slides-81b05a94da3d.pdf", "entity": "stategov", "type": "organization"}
+{"file": "docs/meta-speech-integrity-session-slides-81b05a94da3d.pdf", "entity": "google vault", "type": "technology"}
+{"file": "docs/meta-speech-integrity-session-slides-81b05a94da3d.pdf", "entity": "honduras", "type": "place"}
+{"file": "docs/meta-speech-integrity-session-slides-81b05a94da3d.pdf", "entity": "tegucigalpa", "type": "place"}
+{"file": "docs/re-acan-jonathan-pie-on-londongrad-3878d30ad14e.pdf", "entity": "jonathan pie", "type": "person"}
+{"file": "docs/re-acan-jonathan-pie-on-londongrad-3878d30ad14e.pdf", "entity": "jonathan pie", "type": "program"}
+{"file": "docs/re-acan-jonathan-pie-on-londongrad-3878d30ad14e.pdf", "entity": "londongrad", "type": "program"}
+{"file": "docs/re-acan-jonathan-pie-on-londongrad-3878d30ad14e.pdf", "entity": "daniel j rogers", "type": "person"}
+{"file": "docs/re-acan-jonathan-pie-on-londongrad-3878d30ad14e.pdf", "entity": "louise", "type": "person"}
+{"file": "docs/re-acan-jonathan-pie-on-londongrad-3878d30ad14e.pdf", "entity": "nate sibley", "type": "person"}
+{"file": "docs/re-acan-jonathan-pie-on-londongrad-3878d30ad14e.pdf", "entity": "catherine belton", "type": "person"}
+{"file": "docs/re-acan-jonathan-pie-on-londongrad-3878d30ad14e.pdf", "entity": "oliver bullough", "type": "person"}
+{"file": "docs/re-acan-jonathan-pie-on-londongrad-3878d30ad14e.pdf", "entity": "putin", "type": "person"}
+{"file": "docs/re-acan-jonathan-pie-on-londongrad-3878d30ad14e.pdf", "entity": "rt", "type": "organization"}
+{"file": "docs/re-acan-jonathan-pie-on-londongrad-3878d30ad14e.pdf", "entity": "nyt", "type": "organization"}
+{"file": "docs/re-acan-jonathan-pie-on-londongrad-3878d30ad14e.pdf", "entity": "ti", "type": "organization"}
+{"file": "docs/re-acan-jonathan-pie-on-londongrad-3878d30ad14e.pdf", "entity": "rusi", "type": "organization"}
+{"file": "docs/re-acan-jonathan-pie-on-londongrad-3878d30ad14e.pdf", "entity": "npr", "type": "organization"}
+{"file": "docs/re-acan-jonathan-pie-on-londongrad-3878d30ad14e.pdf", "entity": "global disinformation index", "type": "organization"}
+{"file": "docs/re-acan-jonathan-pie-on-londongrad-3878d30ad14e.pdf", "entity": "uk", "type": "place"}
+{"file": "docs/re-acan-jonathan-pie-on-londongrad-3878d30ad14e.pdf", "entity": "google vault", "type": "technology"}
+{"file": "docs/re-acan-jonathan-pie-on-londongrad-3878d30ad14e.pdf", "entity": "youtube", "type": "technology"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210615-987ba8bd54fd.pdf", "entity": "payton iheme", "type": "person"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210615-987ba8bd54fd.pdf", "entity": "joshua machleder", "type": "person"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210615-987ba8bd54fd.pdf", "entity": "nisha deolalikar", "type": "person"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210615-987ba8bd54fd.pdf", "entity": "molly abbruzzese", "type": "person"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210615-987ba8bd54fd.pdf", "entity": "carrie adams", "type": "person"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210615-987ba8bd54fd.pdf", "entity": "julia eisman", "type": "person"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210615-987ba8bd54fd.pdf", "entity": "kevin wysocki", "type": "person"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210615-987ba8bd54fd.pdf", "entity": "alliance for advancing health online", "type": "program"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210615-987ba8bd54fd.pdf", "entity": "usaid", "type": "organization"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210615-987ba8bd54fd.pdf", "entity": "facebook", "type": "organization"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210615-987ba8bd54fd.pdf", "entity": "merck", "type": "organization"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210615-987ba8bd54fd.pdf", "entity": "world health organization", "type": "organization"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210615-987ba8bd54fd.pdf", "entity": "world bank", "type": "organization"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210615-987ba8bd54fd.pdf", "entity": "mit initiative on the digital economy", "type": "organization"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210615-987ba8bd54fd.pdf", "entity": "sabin vaccine institute", "type": "organization"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210615-987ba8bd54fd.pdf", "entity": "cdc foundation", "type": "organization"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210615-987ba8bd54fd.pdf", "entity": "bay area global health alliance", "type": "organization"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210615-987ba8bd54fd.pdf", "entity": "vaccine confidence project", "type": "program"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210615-987ba8bd54fd.pdf", "entity": "london school of hygiene and tropical medicine", "type": "organization"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210615-987ba8bd54fd.pdf", "entity": "usaid global health", "type": "program"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210615-987ba8bd54fd.pdf", "entity": "center of excellence on democracy human rights and governance", "type": "program"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210615-987ba8bd54fd.pdf", "entity": "london", "type": "place"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210615-987ba8bd54fd.pdf", "entity": "bay area", "type": "place"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210615-987ba8bd54fd.pdf", "entity": "social media", "type": "technology"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210615-987ba8bd54fd.pdf", "entity": "digital platforms", "type": "technology"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210618-e588c872a51d.pdf", "entity": "anton schneider", "type": "person"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210618-e588c872a51d.pdf", "entity": "joshua machleder", "type": "person"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210618-e588c872a51d.pdf", "entity": "kama garrison", "type": "person"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210618-e588c872a51d.pdf", "entity": "adam kaplan", "type": "person"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210618-e588c872a51d.pdf", "entity": "shannon maguire", "type": "person"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210618-e588c872a51d.pdf", "entity": "diana parzik", "type": "person"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210618-e588c872a51d.pdf", "entity": "amy malessa", "type": "person"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210618-e588c872a51d.pdf", "entity": "michael mcnulty", "type": "person"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210618-e588c872a51d.pdf", "entity": "brian vogt", "type": "person"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210618-e588c872a51d.pdf", "entity": "payton iheme", "type": "person"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210618-e588c872a51d.pdf", "entity": "nisha deolalikar", "type": "person"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210618-e588c872a51d.pdf", "entity": "molly abbruzzese", "type": "person"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210618-e588c872a51d.pdf", "entity": "carrie adams", "type": "person"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210618-e588c872a51d.pdf", "entity": "julia eisman", "type": "person"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210618-e588c872a51d.pdf", "entity": "kevin wysocki", "type": "person"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210618-e588c872a51d.pdf", "entity": "usaid", "type": "organization"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210618-e588c872a51d.pdf", "entity": "facebook", "type": "organization"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210618-e588c872a51d.pdf", "entity": "bmgf", "type": "organization"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210618-e588c872a51d.pdf", "entity": "saatchi", "type": "organization"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210618-e588c872a51d.pdf", "entity": "upswell", "type": "organization"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210618-e588c872a51d.pdf", "entity": "nigeria", "type": "place"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210618-e588c872a51d.pdf", "entity": "merck", "type": "organization"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210618-e588c872a51d.pdf", "entity": "world health organization", "type": "organization"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210618-e588c872a51d.pdf", "entity": "world bank", "type": "organization"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210618-e588c872a51d.pdf", "entity": "mit initiative on the digital economy", "type": "program"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210618-e588c872a51d.pdf", "entity": "sabin vaccine institute", "type": "organization"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210618-e588c872a51d.pdf", "entity": "cdc foundation", "type": "organization"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210618-e588c872a51d.pdf", "entity": "bay area global health alliance", "type": "organization"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210618-e588c872a51d.pdf", "entity": "vaccine confidence project at the london school of hygiene and tropical medicine", "type": "program"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210618-e588c872a51d.pdf", "entity": "london school of hygiene and tropical medicine", "type": "organization"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210618-e588c872a51d.pdf", "entity": "alliance for advancing health online", "type": "program"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210618-e588c872a51d.pdf", "entity": "office of infectious disease", "type": "organization"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210618-e588c872a51d.pdf", "entity": "center of excellence on democracy human rights and governance", "type": "program"}
+{"file": "docs/re-alliance-for-advancing-health-online-20210618-e588c872a51d.pdf", "entity": "camris international inc", "type": "organization"}
+{"file": "docs/re-connecting-google-usaid-594ae9e71e5f.pdf", "entity": "vera zakem", "type": "person"}
+{"file": "docs/re-connecting-google-usaid-594ae9e71e5f.pdf", "entity": "ria strassergalvis", "type": "person"}
+{"file": "docs/re-connecting-google-usaid-594ae9e71e5f.pdf", "entity": "josh blumenfeld", "type": "person"}
+{"file": "docs/re-connecting-google-usaid-594ae9e71e5f.pdf", "entity": "usaid", "type": "organization"}
+{"file": "docs/re-connecting-google-usaid-594ae9e71e5f.pdf", "entity": "google", "type": "organization"}
+{"file": "docs/re-connecting-google-usaid-594ae9e71e5f.pdf", "entity": "twitter", "type": "organization"}
+{"file": "docs/re-connecting-google-usaid-594ae9e71e5f.pdf", "entity": "us government", "type": "organization"}
+{"file": "docs/re-connecting-google-usaid-594ae9e71e5f.pdf", "entity": "silicon valley", "type": "place"}
+{"file": "docs/re-connecting-whitney-shaarik-7a8b073300de.pdf", "entity": "whitney dubinsky", "type": "person"}
+{"file": "docs/re-connecting-whitney-shaarik-7a8b073300de.pdf", "entity": "shaarik zafar", "type": "person"}
+{"file": "docs/re-connecting-whitney-shaarik-7a8b073300de.pdf", "entity": "mark lopes", "type": "person"}
+{"file": "docs/re-connecting-whitney-shaarik-7a8b073300de.pdf", "entity": "usaid", "type": "organization"}
+{"file": "docs/re-connecting-whitney-shaarik-7a8b073300de.pdf", "entity": "meta", "type": "organization"}
+{"file": "docs/re-connecting-whitney-shaarik-7a8b073300de.pdf", "entity": "partnership for central america", "type": "organization"}
+{"file": "docs/re-connecting-whitney-shaarik-7a8b073300de.pdf", "entity": "guatemala", "type": "place"}
+{"file": "docs/re-connecting-whitney-shaarik-7a8b073300de.pdf", "entity": "novi", "type": "technology"}
+{"file": "docs/re-elections-coordination-met-usaid-guatemala-476b1b8a616e.pdf", "entity": "karina garcia", "type": "person"}
+{"file": "docs/re-elections-coordination-met-usaid-guatemala-476b1b8a616e.pdf", "entity": "nathalie tarin", "type": "person"}
+{"file": "docs/re-elections-coordination-met-usaid-guatemala-476b1b8a616e.pdf", "entity": "inigo fernandez", "type": "person"}
+{"file": "docs/re-elections-coordination-met-usaid-guatemala-476b1b8a616e.pdf", "entity": "deborah galindo", "type": "person"}
+{"file": "docs/re-elections-coordination-met-usaid-guatemala-476b1b8a616e.pdf", "entity": "cara tanassi", "type": "person"}
+{"file": "docs/re-elections-coordination-met-usaid-guatemala-476b1b8a616e.pdf", "entity": "stacie brown", "type": "person"}
+{"file": "docs/re-elections-coordination-met-usaid-guatemala-476b1b8a616e.pdf", "entity": "maria julia diaz ardaya", "type": "person"}
+{"file": "docs/re-elections-coordination-met-usaid-guatemala-476b1b8a616e.pdf", "entity": "pablo bello", "type": "person"}
+{"file": "docs/re-elections-coordination-met-usaid-guatemala-476b1b8a616e.pdf", "entity": "paula farani", "type": "person"}
+{"file": "docs/re-elections-coordination-met-usaid-guatemala-476b1b8a616e.pdf", "entity": "usaid", "type": "organization"}
+{"file": "docs/re-elections-coordination-met-usaid-guatemala-476b1b8a616e.pdf", "entity": "usaid guatemala", "type": "organization"}
+{"file": "docs/re-elections-coordination-met-usaid-guatemala-476b1b8a616e.pdf", "entity": "meta", "type": "organization"}
+{"file": "docs/re-elections-coordination-met-usaid-guatemala-476b1b8a616e.pdf", "entity": "facebook mexico s de r l de cv", "type": "organization"}
+{"file": "docs/re-elections-coordination-met-usaid-guatemala-476b1b8a616e.pdf", "entity": "democracy and governance office", "type": "organization"}
+{"file": "docs/re-elections-coordination-met-usaid-guatemala-476b1b8a616e.pdf", "entity": "latam asp admin specialist program", "type": "program"}
+{"file": "docs/re-elections-coordination-met-usaid-guatemala-476b1b8a616e.pdf", "entity": "public policy for central america and the caribbean", "type": "program"}
+{"file": "docs/re-elections-coordination-met-usaid-guatemala-476b1b8a616e.pdf", "entity": "cepps", "type": "program"}
+{"file": "docs/re-elections-coordination-met-usaid-guatemala-476b1b8a616e.pdf", "entity": "guatemala", "type": "place"}
+{"file": "docs/re-elections-coordination-met-usaid-guatemala-476b1b8a616e.pdf", "entity": "washington", "type": "place"}
+{"file": "docs/re-elections-coordination-met-usaid-guatemala-476b1b8a616e.pdf", "entity": "central america and the caribbean", "type": "place"}
+{"file": "docs/re-exploring-collaboration-with-fb-20210727-df358557dd3b.pdf", "entity": "jose maria mendoza", "type": "person"}
+{"file": "docs/re-exploring-collaboration-with-fb-20210727-df358557dd3b.pdf", "entity": "ronald u mendoza", "type": "person"}
+{"file": "docs/re-exploring-collaboration-with-fb-20210727-df358557dd3b.pdf", "entity": "greg kehailia", "type": "person"}
+{"file": "docs/re-exploring-collaboration-with-fb-20210727-df358557dd3b.pdf", "entity": "lvyrose s baysic", "type": "person"}
+{"file": "docs/re-exploring-collaboration-with-fb-20210727-df358557dd3b.pdf", "entity": "armiliza c magno", "type": "person"}
+{"file": "docs/re-exploring-collaboration-with-fb-20210727-df358557dd3b.pdf", "entity": "clare", "type": "person"}
+{"file": "docs/re-exploring-collaboration-with-fb-20210727-df358557dd3b.pdf", "entity": "jurel", "type": "person"}
+{"file": "docs/re-exploring-collaboration-with-fb-20210727-df358557dd3b.pdf", "entity": "usaid", "type": "organization"}
+{"file": "docs/re-exploring-collaboration-with-fb-20210727-df358557dd3b.pdf", "entity": "facebook", "type": "organization"}
+{"file": "docs/re-exploring-collaboration-with-fb-20210727-df358557dd3b.pdf", "entity": "facebook philippines", "type": "organization"}
+{"file": "docs/re-exploring-collaboration-with-fb-20210727-df358557dd3b.pdf", "entity": "vera files", "type": "organization"}
+{"file": "docs/re-exploring-collaboration-with-fb-20210727-df358557dd3b.pdf", "entity": "ateneo de manila university", "type": "organization"}
+{"file": "docs/re-exploring-collaboration-with-fb-20210727-df358557dd3b.pdf", "entity": "school of government", "type": "organization"}
+{"file": "docs/re-exploring-collaboration-with-fb-20210727-df358557dd3b.pdf", "entity": "international fact checking network", "type": "organization"}
+{"file": "docs/re-exploring-collaboration-with-fb-20210727-df358557dd3b.pdf", "entity": "washington post", "type": "organization"}
+{"file": "docs/re-exploring-collaboration-with-fb-20210727-df358557dd3b.pdf", "entity": "scientific american", "type": "organization"}
+{"file": "docs/re-exploring-collaboration-with-fb-20210727-df358557dd3b.pdf", "entity": "initiative for media freedom", "type": "program"}
+{"file": "docs/re-exploring-collaboration-with-fb-20210727-df358557dd3b.pdf", "entity": "private sector engagement initiative", "type": "program"}
+{"file": "docs/re-exploring-collaboration-with-fb-20210727-df358557dd3b.pdf", "entity": "philippines", "type": "place"}
+{"file": "docs/re-exploring-collaboration-with-fb-20210727-df358557dd3b.pdf", "entity": "quezon city", "type": "place"}
+{"file": "docs/re-exploring-collaboration-with-fb-20210727-df358557dd3b.pdf", "entity": "loyola heights", "type": "place"}
+{"file": "docs/re-exploring-collaboration-with-fb-20210727-df358557dd3b.pdf", "entity": "youtube", "type": "technology"}
+{"file": "docs/re-exploring-collaboration-with-fb-20210727-df358557dd3b.pdf", "entity": "linkedin", "type": "technology"}
+{"file": "docs/re-follow-up-info-6d630143a352.pdf", "entity": "alina terentii", "type": "person"}
+{"file": "docs/re-follow-up-info-6d630143a352.pdf", "entity": "oxana lutes", "type": "person"}
+{"file": "docs/re-follow-up-info-6d630143a352.pdf", "entity": "roman purici", "type": "person"}
+{"file": "docs/re-follow-up-info-6d630143a352.pdf", "entity": "roxana teodorcic", "type": "person"}
+{"file": "docs/re-follow-up-info-6d630143a352.pdf", "entity": "usaid", "type": "organization"}
+{"file": "docs/re-follow-up-info-6d630143a352.pdf", "entity": "internews", "type": "organization"}
+{"file": "docs/re-follow-up-info-6d630143a352.pdf", "entity": "ijc", "type": "organization"}
+{"file": "docs/re-follow-up-info-6d630143a352.pdf", "entity": "meta", "type": "organization"}
+{"file": "docs/re-follow-up-info-6d630143a352.pdf", "entity": "foreign commonwealth development office", "type": "organization"}
+{"file": "docs/re-follow-up-info-6d630143a352.pdf", "entity": "fcdo", "type": "organization"}
+{"file": "docs/re-follow-up-info-6d630143a352.pdf", "entity": "uk in moldova", "type": "organization"}
+{"file": "docs/re-follow-up-info-6d630143a352.pdf", "entity": "chisinau", "type": "place"}
+{"file": "docs/re-follow-up-info-6d630143a352.pdf", "entity": "moldova", "type": "place"}
+{"file": "docs/re-follow-up-info-6d630143a352.pdf", "entity": "media literacy course", "type": "program"}
+{"file": "docs/re-follow-up-info-6d630143a352.pdf", "entity": "national media support program", "type": "program"}
+{"file": "docs/re-follow-up-info-6d630143a352.pdf", "entity": "trusted partner program", "type": "program"}
+{"file": "docs/re-follow-up-info-6d630143a352.pdf", "entity": "skype", "type": "technology"}
+{"file": "docs/re-introduction-a59819a42ba6.pdf", "entity": "colin thomasjensen", "type": "person"}
+{"file": "docs/re-introduction-a59819a42ba6.pdf", "entity": "brian rice", "type": "person"}
+{"file": "docs/re-introduction-a59819a42ba6.pdf", "entity": "shaarik zafar", "type": "person"}
+{"file": "docs/re-introduction-a59819a42ba6.pdf", "entity": "judd devermont", "type": "person"}
+{"file": "docs/re-introduction-a59819a42ba6.pdf", "entity": "johnny walsh", "type": "person"}
+{"file": "docs/re-introduction-a59819a42ba6.pdf", "entity": "asel", "type": "person"}
+{"file": "docs/re-introduction-a59819a42ba6.pdf", "entity": "usaid", "type": "organization"}
+{"file": "docs/re-introduction-a59819a42ba6.pdf", "entity": "national security council", "type": "organization"}
+{"file": "docs/re-introduction-a59819a42ba6.pdf", "entity": "office of the usaid administrator", "type": "organization"}
+{"file": "docs/re-introduction-a59819a42ba6.pdf", "entity": "ethiopia", "type": "place"}
+{"file": "docs/re-introduction-a59819a42ba6.pdf", "entity": "east africa", "type": "place"}
+{"file": "docs/re-introduction-a59819a42ba6.pdf", "entity": "outlook", "type": "technology"}
+{"file": "docs/re-introduction-a59819a42ba6.pdf", "entity": "ios", "type": "technology"}
+{"file": "docs/re-introduction-antigone-davis-meta-mattito-watson-usaid-e9abe93942a2.pdf", "entity": "antigone davis", "type": "person"}
+{"file": "docs/re-introduction-antigone-davis-meta-mattito-watson-usaid-e9abe93942a2.pdf", "entity": "mattito watson", "type": "person"}
+{"file": "docs/re-introduction-antigone-davis-meta-mattito-watson-usaid-e9abe93942a2.pdf", "entity": "sean litton", "type": "person"}
+{"file": "docs/re-introduction-antigone-davis-meta-mattito-watson-usaid-e9abe93942a2.pdf", "entity": "anna clift", "type": "person"}
+{"file": "docs/re-introduction-antigone-davis-meta-mattito-watson-usaid-e9abe93942a2.pdf", "entity": "meta", "type": "organization"}
+{"file": "docs/re-introduction-antigone-davis-meta-mattito-watson-usaid-e9abe93942a2.pdf", "entity": "usaid", "type": "organization"}
+{"file": "docs/re-introduction-antigone-davis-meta-mattito-watson-usaid-e9abe93942a2.pdf", "entity": "tech coalition", "type": "organization"}
+{"file": "docs/re-introduction-antigone-davis-meta-mattito-watson-usaid-e9abe93942a2.pdf", "entity": "zemitek", "type": "organization"}
+{"file": "docs/re-introduction-antigone-davis-meta-mattito-watson-usaid-e9abe93942a2.pdf", "entity": "children in adversity", "type": "program"}
+{"file": "docs/re-introduction-antigone-davis-meta-mattito-watson-usaid-e9abe93942a2.pdf", "entity": "ddi id hub", "type": "program"}
+{"file": "docs/re-introduction-antigone-davis-meta-mattito-watson-usaid-e9abe93942a2.pdf", "entity": "children youth and families team", "type": "program"}
+{"file": "docs/re-introduction-antigone-davis-meta-mattito-watson-usaid-e9abe93942a2.pdf", "entity": "twitter", "type": "technology"}
+{"file": "docs/re-introduction-antigone-davis-meta-mattito-watson-usaid-e9abe93942a2.pdf", "entity": "linkedin", "type": "technology"}
+{"file": "docs/re-introduction-antigone-davis-meta-mattito-watson-usaid-e9abe93942a2.pdf", "entity": "facebook", "type": "technology"}
+{"file": "docs/re-meeting-request-administator-power-and-youtube-ceo-neal-mohan-at-davos-c6060c850594.pdf", "entity": "nikole burroughs", "type": "person"}
+{"file": "docs/re-meeting-request-administator-power-and-youtube-ceo-neal-mohan-at-davos-c6060c850594.pdf", "entity": "amol shalia", "type": "person"}
+{"file": "docs/re-meeting-request-administator-power-and-youtube-ceo-neal-mohan-at-davos-c6060c850594.pdf", "entity": "blair mallin", "type": "person"}
+{"file": "docs/re-meeting-request-administator-power-and-youtube-ceo-neal-mohan-at-davos-c6060c850594.pdf", "entity": "vera zakem", "type": "person"}
+{"file": "docs/re-meeting-request-administator-power-and-youtube-ceo-neal-mohan-at-davos-c6060c850594.pdf", "entity": "garrett lam", "type": "person"}
+{"file": "docs/re-meeting-request-administator-power-and-youtube-ceo-neal-mohan-at-davos-c6060c850594.pdf", "entity": "adam siegel", "type": "person"}
+{"file": "docs/re-meeting-request-administator-power-and-youtube-ceo-neal-mohan-at-davos-c6060c850594.pdf", "entity": "josh blumenfeld", "type": "person"}
+{"file": "docs/re-meeting-request-administator-power-and-youtube-ceo-neal-mohan-at-davos-c6060c850594.pdf", "entity": "ria", "type": "person"}
+{"file": "docs/re-meeting-request-administator-power-and-youtube-ceo-neal-mohan-at-davos-c6060c850594.pdf", "entity": "neal mohan", "type": "person"}
+{"file": "docs/re-meeting-request-administator-power-and-youtube-ceo-neal-mohan-at-davos-c6060c850594.pdf", "entity": "usaid", "type": "organization"}
+{"file": "docs/re-meeting-request-administator-power-and-youtube-ceo-neal-mohan-at-davos-c6060c850594.pdf", "entity": "youtube", "type": "organization"}
+{"file": "docs/re-meeting-request-administator-power-and-youtube-ceo-neal-mohan-at-davos-c6060c850594.pdf", "entity": "google", "type": "organization"}
+{"file": "docs/re-meeting-request-administator-power-and-youtube-ceo-neal-mohan-at-davos-c6060c850594.pdf", "entity": "aaid fo scheduling", "type": "organization"}
+{"file": "docs/re-meeting-request-administator-power-and-youtube-ceo-neal-mohan-at-davos-c6060c850594.pdf", "entity": "davos", "type": "place"}
+{"file": "docs/re-meeting-request-administator-power-and-youtube-ceo-neal-mohan-at-davos-c6060c850594.pdf", "entity": "twitter", "type": "technology"}
+{"file": "docs/re-michael-camilleri-a8a60b17fdf0.pdf", "entity": "michael camilleri", "type": "person"}
+{"file": "docs/re-michael-camilleri-a8a60b17fdf0.pdf", "entity": "colin thomasjensen", "type": "person"}
+{"file": "docs/re-michael-camilleri-a8a60b17fdf0.pdf", "entity": "brian rice", "type": "person"}
+{"file": "docs/re-michael-camilleri-a8a60b17fdf0.pdf", "entity": "shaarik zafar", "type": "person"}
+{"file": "docs/re-michael-camilleri-a8a60b17fdf0.pdf", "entity": "usaid", "type": "organization"}
+{"file": "docs/re-michael-camilleri-a8a60b17fdf0.pdf", "entity": "office of the usaid administrator", "type": "organization"}
+{"file": "docs/re-michael-camilleri-a8a60b17fdf0.pdf", "entity": "guatemala", "type": "place"}
+{"file": "docs/re-ojo-any-asks-of-meta-facebook-mileydi-meets-w-meta-tomorrow-62283ea0bfe1.pdf", "entity": "stephanie molina", "type": "person"}
+{"file": "docs/re-ojo-any-asks-of-meta-facebook-mileydi-meets-w-meta-tomorrow-62283ea0bfe1.pdf", "entity": "stephen m brager", "type": "person"}
+{"file": "docs/re-ojo-any-asks-of-meta-facebook-mileydi-meets-w-meta-tomorrow-62283ea0bfe1.pdf", "entity": "vera zakem", "type": "person"}
+{"file": "docs/re-ojo-any-asks-of-meta-facebook-mileydi-meets-w-meta-tomorrow-62283ea0bfe1.pdf", "entity": "april o neill", "type": "person"}
+{"file": "docs/re-ojo-any-asks-of-meta-facebook-mileydi-meets-w-meta-tomorrow-62283ea0bfe1.pdf", "entity": "elizabeth beth wager", "type": "person"}
+{"file": "docs/re-ojo-any-asks-of-meta-facebook-mileydi-meets-w-meta-tomorrow-62283ea0bfe1.pdf", "entity": "angelica getahun", "type": "person"}
+{"file": "docs/re-ojo-any-asks-of-meta-facebook-mileydi-meets-w-meta-tomorrow-62283ea0bfe1.pdf", "entity": "jose lopez", "type": "person"}
+{"file": "docs/re-ojo-any-asks-of-meta-facebook-mileydi-meets-w-meta-tomorrow-62283ea0bfe1.pdf", "entity": "robert mcckenney", "type": "person"}
+{"file": "docs/re-ojo-any-asks-of-meta-facebook-mileydi-meets-w-meta-tomorrow-62283ea0bfe1.pdf", "entity": "mileydi", "type": "person"}
+{"file": "docs/re-ojo-any-asks-of-meta-facebook-mileydi-meets-w-meta-tomorrow-62283ea0bfe1.pdf", "entity": "usaid", "type": "organization"}
+{"file": "docs/re-ojo-any-asks-of-meta-facebook-mileydi-meets-w-meta-tomorrow-62283ea0bfe1.pdf", "entity": "meta", "type": "organization"}
+{"file": "docs/re-ojo-any-asks-of-meta-facebook-mileydi-meets-w-meta-tomorrow-62283ea0bfe1.pdf", "entity": "usaid bureau for democracy human rights and governance", "type": "organization"}
+{"file": "docs/re-ojo-any-asks-of-meta-facebook-mileydi-meets-w-meta-tomorrow-62283ea0bfe1.pdf", "entity": "democracy and governance office", "type": "organization"}
+{"file": "docs/re-ojo-any-asks-of-meta-facebook-mileydi-meets-w-meta-tomorrow-62283ea0bfe1.pdf", "entity": "usaid guatemala", "type": "organization"}
+{"file": "docs/re-ojo-any-asks-of-meta-facebook-mileydi-meets-w-meta-tomorrow-62283ea0bfe1.pdf", "entity": "drg", "type": "organization"}
+{"file": "docs/re-ojo-any-asks-of-meta-facebook-mileydi-meets-w-meta-tomorrow-62283ea0bfe1.pdf", "entity": "guatemala", "type": "place"}
+{"file": "docs/re-ojo-any-asks-of-meta-facebook-mileydi-meets-w-meta-tomorrow-62283ea0bfe1.pdf", "entity": "facebook", "type": "technology"}
+{"file": "docs/re-request-for-meeting-on-misinfo-and-promoting-authoritative-content-f0a5b96e60c6.pdf", "entity": "josh blumenfeld", "type": "person"}
+{"file": "docs/re-request-for-meeting-on-misinfo-and-promoting-authoritative-content-f0a5b96e60c6.pdf", "entity": "colin thomas jensen", "type": "person"}
+{"file": "docs/re-request-for-meeting-on-misinfo-and-promoting-authoritative-content-f0a5b96e60c6.pdf", "entity": "connie larossa", "type": "person"}
+{"file": "docs/re-request-for-meeting-on-misinfo-and-promoting-authoritative-content-f0a5b96e60c6.pdf", "entity": "johnny walsh", "type": "person"}
+{"file": "docs/re-request-for-meeting-on-misinfo-and-promoting-authoritative-content-f0a5b96e60c6.pdf", "entity": "vera zakem", "type": "person"}
+{"file": "docs/re-request-for-meeting-on-misinfo-and-promoting-authoritative-content-f0a5b96e60c6.pdf", "entity": "ria strasser galvis", "type": "person"}
+{"file": "docs/re-request-for-meeting-on-misinfo-and-promoting-authoritative-content-f0a5b96e60c6.pdf", "entity": "usaid", "type": "organization"}
+{"file": "docs/re-request-for-meeting-on-misinfo-and-promoting-authoritative-content-f0a5b96e60c6.pdf", "entity": "google", "type": "organization"}
+{"file": "docs/re-request-for-meeting-on-misinfo-and-promoting-authoritative-content-f0a5b96e60c6.pdf", "entity": "google public policy", "type": "organization"}
+{"file": "docs/re-request-for-meeting-on-misinfo-and-promoting-authoritative-content-f0a5b96e60c6.pdf", "entity": "youtube", "type": "technology"}
+{"file": "docs/re-request-for-meeting-on-misinfo-and-promoting-authoritative-content-f0a5b96e60c6.pdf", "entity": "twitter", "type": "technology"}
+{"file": "docs/re-see-you-soon-mdm-learning-retreat-january-31-2023-open-govhub-washington-dc-a1a911020988.pdf", "entity": "erica chiusano", "type": "person"}
+{"file": "docs/re-see-you-soon-mdm-learning-retreat-january-31-2023-open-govhub-washington-dc-a1a911020988.pdf", "entity": "susan abbott", "type": "person"}
+{"file": "docs/re-see-you-soon-mdm-learning-retreat-january-31-2023-open-govhub-washington-dc-a1a911020988.pdf", "entity": "meral karan", "type": "person"}
+{"file": "docs/re-see-you-soon-mdm-learning-retreat-january-31-2023-open-govhub-washington-dc-a1a911020988.pdf", "entity": "kristoffer svingen", "type": "person"}
+{"file": "docs/re-see-you-soon-mdm-learning-retreat-january-31-2023-open-govhub-washington-dc-a1a911020988.pdf", "entity": "vera zakem", "type": "person"}
+{"file": "docs/re-see-you-soon-mdm-learning-retreat-january-31-2023-open-govhub-washington-dc-a1a911020988.pdf", "entity": "alasdair stuart", "type": "person"}
+{"file": "docs/re-see-you-soon-mdm-learning-retreat-january-31-2023-open-govhub-washington-dc-a1a911020988.pdf", "entity": "us agency for international development", "type": "organization"}
+{"file": "docs/re-see-you-soon-mdm-learning-retreat-january-31-2023-open-govhub-washington-dc-a1a911020988.pdf", "entity": "bbc media action", "type": "organization"}
+{"file": "docs/re-see-you-soon-mdm-learning-retreat-january-31-2023-open-govhub-washington-dc-a1a911020988.pdf", "entity": "center for democracy human rights and governance", "type": "organization"}
+{"file": "docs/re-see-you-soon-mdm-learning-retreat-january-31-2023-open-govhub-washington-dc-a1a911020988.pdf", "entity": "democratic resilience and innovation team", "type": "program"}
+{"file": "docs/re-see-you-soon-mdm-learning-retreat-january-31-2023-open-govhub-washington-dc-a1a911020988.pdf", "entity": "mdm learning retreat", "type": "program"}
+{"file": "docs/re-see-you-soon-mdm-learning-retreat-january-31-2023-open-govhub-washington-dc-a1a911020988.pdf", "entity": "open govhub", "type": "place"}
+{"file": "docs/re-see-you-soon-mdm-learning-retreat-january-31-2023-open-govhub-washington-dc-a1a911020988.pdf", "entity": "washington dc", "type": "place"}
+{"file": "docs/re-see-you-soon-mdm-learning-retreat-january-31-2023-open-govhub-washington-dc-a1a911020988.pdf", "entity": "google vault", "type": "technology"}
+{"file": "docs/re-speaker-4b87acb29d16.pdf", "entity": "daniel stolkowski", "type": "person"}
+{"file": "docs/re-speaker-4b87acb29d16.pdf", "entity": "leo ruth", "type": "person"}
+{"file": "docs/re-speaker-4b87acb29d16.pdf", "entity": "diana parzik", "type": "person"}
+{"file": "docs/re-speaker-4b87acb29d16.pdf", "entity": "dr rogers", "type": "person"}
+{"file": "docs/re-speaker-4b87acb29d16.pdf", "entity": "john", "type": "person"}
+{"file": "docs/re-speaker-4b87acb29d16.pdf", "entity": "usaid", "type": "organization"}
+{"file": "docs/re-speaker-4b87acb29d16.pdf", "entity": "usaid office of security", "type": "organization"}
+{"file": "docs/re-speaker-4b87acb29d16.pdf", "entity": "sec od", "type": "organization"}
+{"file": "docs/re-speaker-4b87acb29d16.pdf", "entity": "ddi", "type": "organization"}
+{"file": "docs/re-speaker-4b87acb29d16.pdf", "entity": "google vault", "type": "technology"}
+{"file": "docs/re-speaker-4b87acb29d16.pdf", "entity": "google calendar", "type": "technology"}
+{"file": "docs/re-speaker-4b87acb29d16.pdf", "entity": "washington dc", "type": "place"}
+{"file": "docs/re-speaker-4b87acb29d16.pdf", "entity": "1300 pennsylvania ave", "type": "place"}
+{"file": "docs/re-urgent-request-remove-posts-threatening-ndi-libya-partner-on-facebook-2b66260b6774.pdf", "entity": "zabe shafi", "type": "person"}
+{"file": "docs/re-urgent-request-remove-posts-threatening-ndi-libya-partner-on-facebook-2b66260b6774.pdf", "entity": "teddy wilhite", "type": "person"}
+{"file": "docs/re-urgent-request-remove-posts-threatening-ndi-libya-partner-on-facebook-2b66260b6774.pdf", "entity": "khaled koubaa", "type": "person"}
+{"file": "docs/re-urgent-request-remove-posts-threatening-ndi-libya-partner-on-facebook-2b66260b6774.pdf", "entity": "brian giacometti", "type": "person"}
+{"file": "docs/re-urgent-request-remove-posts-threatening-ndi-libya-partner-on-facebook-2b66260b6774.pdf", "entity": "nathan park", "type": "person"}
+{"file": "docs/re-urgent-request-remove-posts-threatening-ndi-libya-partner-on-facebook-2b66260b6774.pdf", "entity": "brendan wheeler", "type": "person"}
+{"file": "docs/re-urgent-request-remove-posts-threatening-ndi-libya-partner-on-facebook-2b66260b6774.pdf", "entity": "marwa", "type": "person"}
+{"file": "docs/re-urgent-request-remove-posts-threatening-ndi-libya-partner-on-facebook-2b66260b6774.pdf", "entity": "mohamed moaigal", "type": "person"}
+{"file": "docs/re-urgent-request-remove-posts-threatening-ndi-libya-partner-on-facebook-2b66260b6774.pdf", "entity": "h20", "type": "organization"}
+{"file": "docs/re-urgent-request-remove-posts-threatening-ndi-libya-partner-on-facebook-2b66260b6774.pdf", "entity": "national democratic institute", "type": "organization"}
+{"file": "docs/re-urgent-request-remove-posts-threatening-ndi-libya-partner-on-facebook-2b66260b6774.pdf", "entity": "usaid libya", "type": "program"}
+{"file": "docs/re-urgent-request-remove-posts-threatening-ndi-libya-partner-on-facebook-2b66260b6774.pdf", "entity": "facebook", "type": "technology"}
+{"file": "docs/re-urgent-request-remove-posts-threatening-ndi-libya-partner-on-facebook-2b66260b6774.pdf", "entity": "libya", "type": "place"}
+{"file": "docs/re-urgent-request-remove-posts-threatening-ndi-libya-partner-on-facebook-2b66260b6774.pdf", "entity": "tunis", "type": "place"}
+{"file": "docs/re-urgent-request-remove-posts-threatening-ndi-libya-partner-on-facebook-2b66260b6774.pdf", "entity": "middle east and north africa", "type": "place"}
+{"file": "docs/re-usaid-and-digital-evidence-in-ukraine-2f6fe82f4b83.pdf", "entity": "patricia hunter", "type": "person"}
+{"file": "docs/re-usaid-and-digital-evidence-in-ukraine-2f6fe82f4b83.pdf", "entity": "lorri anne meils", "type": "person"}
+{"file": "docs/re-usaid-and-digital-evidence-in-ukraine-2f6fe82f4b83.pdf", "entity": "christina sheetz", "type": "person"}
+{"file": "docs/re-usaid-and-digital-evidence-in-ukraine-2f6fe82f4b83.pdf", "entity": "miranda sissons", "type": "person"}
+{"file": "docs/re-usaid-and-digital-evidence-in-ukraine-2f6fe82f4b83.pdf", "entity": "amy singh", "type": "person"}
+{"file": "docs/re-usaid-and-digital-evidence-in-ukraine-2f6fe82f4b83.pdf", "entity": "laura pavlovic", "type": "person"}
+{"file": "docs/re-usaid-and-digital-evidence-in-ukraine-2f6fe82f4b83.pdf", "entity": "sabeen dhanani", "type": "person"}
+{"file": "docs/re-usaid-and-digital-evidence-in-ukraine-2f6fe82f4b83.pdf", "entity": "john obryan", "type": "person"}
+{"file": "docs/re-usaid-and-digital-evidence-in-ukraine-2f6fe82f4b83.pdf", "entity": "johnny walsh", "type": "person"}
+{"file": "docs/re-usaid-and-digital-evidence-in-ukraine-2f6fe82f4b83.pdf", "entity": "meral karan", "type": "person"}
+{"file": "docs/re-usaid-and-digital-evidence-in-ukraine-2f6fe82f4b83.pdf", "entity": "kira mitre", "type": "person"}
+{"file": "docs/re-usaid-and-digital-evidence-in-ukraine-2f6fe82f4b83.pdf", "entity": "alex warofka", "type": "person"}
+{"file": "docs/re-usaid-and-digital-evidence-in-ukraine-2f6fe82f4b83.pdf", "entity": "usaid", "type": "organization"}
+{"file": "docs/re-usaid-and-digital-evidence-in-ukraine-2f6fe82f4b83.pdf", "entity": "center of excellence for democracy human rights and governance", "type": "organization"}
+{"file": "docs/re-usaid-and-digital-evidence-in-ukraine-2f6fe82f4b83.pdf", "entity": "berkeley law school human rights clinic investigations lab", "type": "organization"}
+{"file": "docs/re-usaid-and-digital-evidence-in-ukraine-2f6fe82f4b83.pdf", "entity": "meta", "type": "organization"}
+{"file": "docs/re-usaid-and-digital-evidence-in-ukraine-2f6fe82f4b83.pdf", "entity": "gifct", "type": "organization"}
+{"file": "docs/re-usaid-and-digital-evidence-in-ukraine-2f6fe82f4b83.pdf", "entity": "stopncii", "type": "program"}
+{"file": "docs/re-usaid-and-digital-evidence-in-ukraine-2f6fe82f4b83.pdf", "entity": "threat exchange", "type": "technology"}
+{"file": "docs/re-usaid-and-digital-evidence-in-ukraine-2f6fe82f4b83.pdf", "entity": "summit for democracy", "type": "program"}
+{"file": "docs/re-usaid-and-digital-evidence-in-ukraine-2f6fe82f4b83.pdf", "entity": "ukraine evidence", "type": "technology"}
+{"file": "docs/re-usaid-and-digital-evidence-in-ukraine-2f6fe82f4b83.pdf", "entity": "ukraine", "type": "place"}
+{"file": "docs/re-usaid-and-digital-evidence-in-ukraine-2f6fe82f4b83.pdf", "entity": "pentagon", "type": "place"}
+{"file": "docs/re-usaid-and-digital-evidence-in-ukraine-2f6fe82f4b83.pdf", "entity": "washington", "type": "place"}
+{"file": "docs/re-usaid-and-whatsapp-e2ae851c17ec.pdf", "entity": "megan metcalf", "type": "person"}
+{"file": "docs/re-usaid-and-whatsapp-e2ae851c17ec.pdf", "entity": "zecharia kahn", "type": "person"}
+{"file": "docs/re-usaid-and-whatsapp-e2ae851c17ec.pdf", "entity": "suzanne wachter", "type": "person"}
+{"file": "docs/re-usaid-and-whatsapp-e2ae851c17ec.pdf", "entity": "ben supple", "type": "person"}
+{"file": "docs/re-usaid-and-whatsapp-e2ae851c17ec.pdf", "entity": "cristiane reis", "type": "person"}
+{"file": "docs/re-usaid-and-whatsapp-e2ae851c17ec.pdf", "entity": "us agency for international development", "type": "organization"}
+{"file": "docs/re-usaid-and-whatsapp-e2ae851c17ec.pdf", "entity": "office of the chief information officer", "type": "organization"}
+{"file": "docs/re-usaid-and-whatsapp-e2ae851c17ec.pdf", "entity": "office of the general counsel", "type": "organization"}
+{"file": "docs/re-usaid-and-whatsapp-e2ae851c17ec.pdf", "entity": "cdc", "type": "organization"}
+{"file": "docs/re-usaid-and-whatsapp-e2ae851c17ec.pdf", "entity": "facebook", "type": "organization"}
+{"file": "docs/re-usaid-and-whatsapp-e2ae851c17ec.pdf", "entity": "whatsapp", "type": "technology"}
+{"file": "docs/re-usaid-and-whatsapp-e2ae851c17ec.pdf", "entity": "us federal government", "type": "organization"}
+{"file": "docs/re-usaid-and-whatsapp-e2ae851c17ec.pdf", "entity": "state", "type": "organization"}
+{"file": "docs/re-usaid-international-digital-democracy-initiative-6024b9c59f9e.pdf", "entity": "lorri anne meils", "type": "person"}
+{"file": "docs/re-usaid-international-digital-democracy-initiative-6024b9c59f9e.pdf", "entity": "amy singh", "type": "person"}
+{"file": "docs/re-usaid-international-digital-democracy-initiative-6024b9c59f9e.pdf", "entity": "flavia alves", "type": "person"}
+{"file": "docs/re-usaid-international-digital-democracy-initiative-6024b9c59f9e.pdf", "entity": "payton iheme", "type": "person"}
+{"file": "docs/re-usaid-international-digital-democracy-initiative-6024b9c59f9e.pdf", "entity": "miranda sissons", "type": "person"}
+{"file": "docs/re-usaid-international-digital-democracy-initiative-6024b9c59f9e.pdf", "entity": "betsy popken", "type": "person"}
+{"file": "docs/re-usaid-international-digital-democracy-initiative-6024b9c59f9e.pdf", "entity": "zvika kriegger", "type": "person"}
+{"file": "docs/re-usaid-international-digital-democracy-initiative-6024b9c59f9e.pdf", "entity": "ben olson", "type": "person"}
+{"file": "docs/re-usaid-international-digital-democracy-initiative-6024b9c59f9e.pdf", "entity": "usaid", "type": "organization"}
+{"file": "docs/re-usaid-international-digital-democracy-initiative-6024b9c59f9e.pdf", "entity": "center of excellence for democracy human rights and governance", "type": "organization"}
+{"file": "docs/re-usaid-international-digital-democracy-initiative-6024b9c59f9e.pdf", "entity": "facebook", "type": "organization"}
+{"file": "docs/re-usaid-international-digital-democracy-initiative-6024b9c59f9e.pdf", "entity": "orrick", "type": "organization"}
+{"file": "docs/re-usaid-international-digital-democracy-initiative-6024b9c59f9e.pdf", "entity": "nscati", "type": "organization"}
+{"file": "docs/re-usaid-international-digital-democracy-initiative-6024b9c59f9e.pdf", "entity": "usaid international digital democracy initiative", "type": "program"}
+{"file": "docs/re-usaid-international-digital-democracy-initiative-6024b9c59f9e.pdf", "entity": "international digital democracy initiative", "type": "program"}
+{"file": "docs/re-usaid-international-digital-democracy-initiative-6024b9c59f9e.pdf", "entity": "summit for democracies", "type": "program"}
+{"file": "docs/re-usaid-international-digital-democracy-initiative-6024b9c59f9e.pdf", "entity": "democracy summit", "type": "program"}
+{"file": "docs/re-usaid-international-digital-democracy-initiative-6024b9c59f9e.pdf", "entity": "san francisco", "type": "place"}
+{"file": "docs/re-usaid-international-digital-democracy-initiative-6024b9c59f9e.pdf", "entity": "twitter", "type": "technology"}
+{"file": "docs/re-usaid-presentation-april-tech-breakfast-93e918551dfa.pdf", "entity": "natalia leal", "type": "person"}
+{"file": "docs/re-usaid-presentation-april-tech-breakfast-93e918551dfa.pdf", "entity": "abigail lackman", "type": "person"}
+{"file": "docs/re-usaid-presentation-april-tech-breakfast-93e918551dfa.pdf", "entity": "lucia gomez", "type": "person"}
+{"file": "docs/re-usaid-presentation-april-tech-breakfast-93e918551dfa.pdf", "entity": "diego bassante", "type": "person"}
+{"file": "docs/re-usaid-presentation-april-tech-breakfast-93e918551dfa.pdf", "entity": "brian townsend", "type": "person"}
+{"file": "docs/re-usaid-presentation-april-tech-breakfast-93e918551dfa.pdf", "entity": "carolina valencia marquez", "type": "person"}
+{"file": "docs/re-usaid-presentation-april-tech-breakfast-93e918551dfa.pdf", "entity": "aura maria anchez", "type": "person"}
+{"file": "docs/re-usaid-presentation-april-tech-breakfast-93e918551dfa.pdf", "entity": "reuben smith vaughan", "type": "person"}
+{"file": "docs/re-usaid-presentation-april-tech-breakfast-93e918551dfa.pdf", "entity": "santiago orduz salazar", "type": "person"}
+{"file": "docs/re-usaid-presentation-april-tech-breakfast-93e918551dfa.pdf", "entity": "armando leon", "type": "person"}
+{"file": "docs/re-usaid-presentation-april-tech-breakfast-93e918551dfa.pdf", "entity": "maria alexandra", "type": "person"}
+{"file": "docs/re-usaid-presentation-april-tech-breakfast-93e918551dfa.pdf", "entity": "lina maria quintero bohorquez", "type": "person"}
+{"file": "docs/re-usaid-presentation-april-tech-breakfast-93e918551dfa.pdf", "entity": "paulo gomez", "type": "person"}
+{"file": "docs/re-usaid-presentation-april-tech-breakfast-93e918551dfa.pdf", "entity": "catalina rengifo", "type": "person"}
+{"file": "docs/re-usaid-presentation-april-tech-breakfast-93e918551dfa.pdf", "entity": "usaid", "type": "organization"}
+{"file": "docs/re-usaid-presentation-april-tech-breakfast-93e918551dfa.pdf", "entity": "united states embassy in colombia", "type": "organization"}
+{"file": "docs/re-usaid-presentation-april-tech-breakfast-93e918551dfa.pdf", "entity": "ibm", "type": "organization"}
+{"file": "docs/re-usaid-presentation-april-tech-breakfast-93e918551dfa.pdf", "entity": "amazon", "type": "organization"}
+{"file": "docs/re-usaid-presentation-april-tech-breakfast-93e918551dfa.pdf", "entity": "microsoft", "type": "organization"}
+{"file": "docs/re-usaid-presentation-april-tech-breakfast-93e918551dfa.pdf", "entity": "directv", "type": "organization"}
+{"file": "docs/re-usaid-presentation-april-tech-breakfast-93e918551dfa.pdf", "entity": "uber", "type": "organization"}
+{"file": "docs/re-usaid-presentation-april-tech-breakfast-93e918551dfa.pdf", "entity": "twitter", "type": "organization"}
+{"file": "docs/re-usaid-presentation-april-tech-breakfast-93e918551dfa.pdf", "entity": "asite", "type": "organization"}
+{"file": "docs/re-usaid-presentation-april-tech-breakfast-93e918551dfa.pdf", "entity": "colombia", "type": "place"}
+{"file": "docs/re-usaid-presentation-april-tech-breakfast-93e918551dfa.pdf", "entity": "united states", "type": "place"}
+{"file": "docs/re-usaid-presentation-april-tech-breakfast-93e918551dfa.pdf", "entity": "european union", "type": "place"}
+{"file": "docs/re-usaid-presentation-april-tech-breakfast-93e918551dfa.pdf", "entity": "internet", "type": "technology"}
+{"file": "docs/re-usaid-presentation-april-tech-breakfast-93e918551dfa.pdf", "entity": "april tech breakfast", "type": "program"}
+{"file": "docs/re-usaid-presentation-april-tech-breakfast-93e918551dfa.pdf", "entity": "usaid colombia", "type": "program"}
+{"file": "docs/re-usaid-presentation-april-tech-breakfast-93e918551dfa.pdf", "entity": "public private partnerships", "type": "program"}
+{"file": "docs/re-wwu-update-for-the-administrator-4e7cce55b6eb.pdf", "entity": "fereena qiyam", "type": "person"}
+{"file": "docs/re-wwu-update-for-the-administrator-4e7cce55b6eb.pdf", "entity": "vera zakem", "type": "person"}
+{"file": "docs/re-wwu-update-for-the-administrator-4e7cce55b6eb.pdf", "entity": "alexa keith", "type": "person"}
+{"file": "docs/re-wwu-update-for-the-administrator-4e7cce55b6eb.pdf", "entity": "johnny walsh", "type": "person"}
+{"file": "docs/re-wwu-update-for-the-administrator-4e7cce55b6eb.pdf", "entity": "mark billera", "type": "person"}
+{"file": "docs/re-wwu-update-for-the-administrator-4e7cce55b6eb.pdf", "entity": "meral karan", "type": "person"}
+{"file": "docs/re-wwu-update-for-the-administrator-4e7cce55b6eb.pdf", "entity": "chris runyan", "type": "person"}
+{"file": "docs/re-wwu-update-for-the-administrator-4e7cce55b6eb.pdf", "entity": "usaid", "type": "organization"}
+{"file": "docs/re-wwu-update-for-the-administrator-4e7cce55b6eb.pdf", "entity": "information resilience council", "type": "program"}
+{"file": "docs/re-wwu-update-for-the-administrator-4e7cce55b6eb.pdf", "entity": "bureau for democracy development and innovation", "type": "organization"}
+{"file": "docs/re-wwu-update-for-the-administrator-4e7cce55b6eb.pdf", "entity": "africa bureau", "type": "organization"}
+{"file": "docs/re-wwu-update-for-the-administrator-4e7cce55b6eb.pdf", "entity": "ddi correspondence", "type": "organization"}
+{"file": "docs/re-wwu-update-for-the-administrator-4e7cce55b6eb.pdf", "entity": "drg troika", "type": "organization"}
+{"file": "docs/room-update-alphabet-brief-election-security-and-lessons-learned-redacted-41f5a1872fc8.pdf", "entity": "alphabet", "type": "organization"}
+{"file": "docs/room-update-alphabet-brief-election-security-and-lessons-learned-redacted-41f5a1872fc8.pdf", "entity": "google", "type": "organization"}
+{"file": "docs/room-update-alphabet-brief-election-security-and-lessons-learned-redacted-41f5a1872fc8.pdf", "entity": "usaid", "type": "organization"}
+{"file": "docs/room-update-alphabet-brief-election-security-and-lessons-learned-redacted-41f5a1872fc8.pdf", "entity": "dhs", "type": "organization"}
+{"file": "docs/room-update-alphabet-brief-election-security-and-lessons-learned-redacted-41f5a1872fc8.pdf", "entity": "state", "type": "organization"}
+{"file": "docs/room-update-alphabet-brief-election-security-and-lessons-learned-redacted-41f5a1872fc8.pdf", "entity": "gec", "type": "organization"}
+{"file": "docs/room-update-alphabet-brief-election-security-and-lessons-learned-redacted-41f5a1872fc8.pdf", "entity": "c st", "type": "place"}
+{"file": "docs/room-update-alphabet-brief-election-security-and-lessons-learned-redacted-41f5a1872fc8.pdf", "entity": "briefing room 1408", "type": "place"}
+{"file": "docs/room-update-alphabet-brief-election-security-and-lessons-learned-redacted-41f5a1872fc8.pdf", "entity": "alexis o frisbie", "type": "person"}
+{"file": "docs/room-update-alphabet-brief-election-security-and-lessons-learned-redacted-41f5a1872fc8.pdf", "entity": "david", "type": "person"}
+{"file": "docs/room-update-alphabet-brief-election-security-and-lessons-learned-redacted-41f5a1872fc8.pdf", "entity": "josh blumenfeld", "type": "person"}
+{"file": "docs/room-update-alphabet-brief-election-security-and-lessons-learned-redacted-41f5a1872fc8.pdf", "entity": "ria strasser galvis", "type": "person"}
+{"file": "docs/room-update-alphabet-brief-election-security-and-lessons-learned-redacted-41f5a1872fc8.pdf", "entity": "connie larossa", "type": "person"}
+{"file": "docs/room-update-alphabet-brief-election-security-and-lessons-learned-redacted-41f5a1872fc8.pdf", "entity": "zsofia budai", "type": "person"}
+{"file": "docs/room-update-alphabet-brief-election-security-and-lessons-learned-redacted-41f5a1872fc8.pdf", "entity": "lovisa a williams", "type": "person"}
+{"file": "docs/room-update-alphabet-brief-election-security-and-lessons-learned-redacted-41f5a1872fc8.pdf", "entity": "sharri r clark", "type": "person"}
+{"file": "docs/room-update-alphabet-brief-election-security-and-lessons-learned-redacted-41f5a1872fc8.pdf", "entity": "jonathan s rose", "type": "person"}
+{"file": "docs/room-update-alphabet-brief-election-security-and-lessons-learned-redacted-41f5a1872fc8.pdf", "entity": "erin molnar mains", "type": "person"}
+{"file": "docs/room-update-alphabet-brief-election-security-and-lessons-learned-redacted-41f5a1872fc8.pdf", "entity": "molly l stephenson", "type": "person"}
+{"file": "docs/room-update-alphabet-brief-election-security-and-lessons-learned-redacted-41f5a1872fc8.pdf", "entity": "justin d maddox", "type": "person"}
+{"file": "docs/room-update-alphabet-brief-election-security-and-lessons-learned-redacted-41f5a1872fc8.pdf", "entity": "megan anderson", "type": "person"}
+{"file": "docs/room-update-alphabet-brief-election-security-and-lessons-learned-redacted-41f5a1872fc8.pdf", "entity": "vera zakem", "type": "person"}
+{"file": "docs/room-update-alphabet-brief-election-security-and-lessons-learned-redacted-41f5a1872fc8.pdf", "entity": "rebecca fradkin", "type": "person"}
+{"file": "docs/room-update-alphabet-brief-election-security-and-lessons-learned-redacted-41f5a1872fc8.pdf", "entity": "hilda v esquivel", "type": "person"}
+{"file": "docs/room-update-alphabet-brief-election-security-and-lessons-learned-redacted-41f5a1872fc8.pdf", "entity": "ian c moss", "type": "person"}
+{"file": "docs/room-update-alphabet-brief-election-security-and-lessons-learned-redacted-41f5a1872fc8.pdf", "entity": "kevin davis", "type": "person"}
+{"file": "docs/room-update-alphabet-brief-election-security-and-lessons-learned-redacted-41f5a1872fc8.pdf", "entity": "roslyn a sharpe", "type": "person"}
+{"file": "docs/room-update-alphabet-brief-election-security-and-lessons-learned-redacted-41f5a1872fc8.pdf", "entity": "madeline c libbey", "type": "person"}
+{"file": "docs/room-update-alphabet-brief-election-security-and-lessons-learned-redacted-41f5a1872fc8.pdf", "entity": "marta u churella", "type": "person"}
+{"file": "docs/room-update-alphabet-brief-election-security-and-lessons-learned-redacted-41f5a1872fc8.pdf", "entity": "joseph a parente", "type": "person"}
+{"file": "docs/room-update-alphabet-brief-election-security-and-lessons-learned-redacted-41f5a1872fc8.pdf", "entity": "laurie richardson", "type": "person"}
+{"file": "docs/room-update-alphabet-brief-election-security-and-lessons-learned-redacted-41f5a1872fc8.pdf", "entity": "shane huntley", "type": "person"}
+{"file": "docs/sudan-facebook-post-removal-request-981da90fd94e.pdf", "entity": "maureen nealon", "type": "person"}
+{"file": "docs/sudan-facebook-post-removal-request-981da90fd94e.pdf", "entity": "zach", "type": "person"}
+{"file": "docs/sudan-facebook-post-removal-request-981da90fd94e.pdf", "entity": "usaid", "type": "organization"}
+{"file": "docs/sudan-facebook-post-removal-request-981da90fd94e.pdf", "entity": "chemonics", "type": "organization"}
+{"file": "docs/sudan-facebook-post-removal-request-981da90fd94e.pdf", "entity": "sudan", "type": "place"}
+{"file": "docs/sudan-facebook-post-removal-request-981da90fd94e.pdf", "entity": "facebook", "type": "technology"}
+{"file": "docs/sudan-facebook-post-removal-request-981da90fd94e.pdf", "entity": "cia", "type": "organization"}
+{"file": "docs/sudan-facebook-post-removal-request-981da90fd94e.pdf", "entity": "office of transition initiatives", "type": "organization"}
+{"file": "docs/sudan-facebook-post-removal-request-981da90fd94e.pdf", "entity": "google groups", "type": "technology"}
+{"file": "docs/u-s-ambassador-in-guatemala-2b8f885b99f1.pdf", "entity": "meta", "type": "organization"}
+{"file": "docs/u-s-ambassador-in-guatemala-2b8f885b99f1.pdf", "entity": "mexico city", "type": "place"}
+{"file": "docs/u-s-ambassador-in-guatemala-2b8f885b99f1.pdf", "entity": "william w pop", "type": "person"}
+{"file": "docs/u-s-ambassador-in-guatemala-2b8f885b99f1.pdf", "entity": "embassy of the united states in guatemala city", "type": "organization"}
+{"file": "docs/u-s-ambassador-in-guatemala-2b8f885b99f1.pdf", "entity": "guatemala", "type": "place"}
+{"file": "docs/u-s-ambassador-in-guatemala-2b8f885b99f1.pdf", "entity": "guatemala city", "type": "place"}
+{"file": "docs/u-s-ambassador-in-guatemala-2b8f885b99f1.pdf", "entity": "zona viva forum", "type": "place"}
+{"file": "docs/u-s-ambassador-in-guatemala-2b8f885b99f1.pdf", "entity": "augmented reality", "type": "technology"}
+{"file": "docs/u-s-ambassador-in-guatemala-2b8f885b99f1.pdf", "entity": "metaverse", "type": "technology"}
+{"file": "docs/u-s-ambassador-in-guatemala-2b8f885b99f1.pdf", "entity": "internet", "type": "technology"}
+{"file": "docs/u-s-ambassador-in-guatemala-2b8f885b99f1.pdf", "entity": "augmented reality training program", "type": "program"}
+{"file": "docs/u-s-ambassador-in-guatemala-2b8f885b99f1.pdf", "entity": "ingo fernandez", "type": "person"}
+{"file": "docs/u-s-ambassador-in-guatemala-2b8f885b99f1.pdf", "entity": "mexico", "type": "place"}
+{"file": "docs/u-s-ambassador-in-guatemala-2b8f885b99f1.pdf", "entity": "central america", "type": "place"}
+{"file": "docs/u-s-ambassador-in-guatemala-2b8f885b99f1.pdf", "entity": "caribbean", "type": "place"}
+{"file": "docs/usaid-s4d-concept-note-pro-info-cf8db2517234.pdf", "entity": "vera zakem", "type": "person"}
+{"file": "docs/usaid-s4d-concept-note-pro-info-cf8db2517234.pdf", "entity": "cari mcachren", "type": "person"}
+{"file": "docs/usaid-s4d-concept-note-pro-info-cf8db2517234.pdf", "entity": "john d matchison", "type": "person"}
+{"file": "docs/usaid-s4d-concept-note-pro-info-cf8db2517234.pdf", "entity": "tim maurer", "type": "person"}
+{"file": "docs/usaid-s4d-concept-note-pro-info-cf8db2517234.pdf", "entity": "christina s droggitis", "type": "person"}
+{"file": "docs/usaid-s4d-concept-note-pro-info-cf8db2517234.pdf", "entity": "allison l peters", "type": "person"}
+{"file": "docs/usaid-s4d-concept-note-pro-info-cf8db2517234.pdf", "entity": "lynn m sicade", "type": "person"}
+{"file": "docs/usaid-s4d-concept-note-pro-info-cf8db2517234.pdf", "entity": "jonathan s rose", "type": "person"}
+{"file": "docs/usaid-s4d-concept-note-pro-info-cf8db2517234.pdf", "entity": "erica chiusano", "type": "person"}
+{"file": "docs/usaid-s4d-concept-note-pro-info-cf8db2517234.pdf", "entity": "rosarie tucci", "type": "person"}
+{"file": "docs/usaid-s4d-concept-note-pro-info-cf8db2517234.pdf", "entity": "laura pavlovic", "type": "person"}
+{"file": "docs/usaid-s4d-concept-note-pro-info-cf8db2517234.pdf", "entity": "mark billera", "type": "person"}
+{"file": "docs/usaid-s4d-concept-note-pro-info-cf8db2517234.pdf", "entity": "brian vogt", "type": "person"}
+{"file": "docs/usaid-s4d-concept-note-pro-info-cf8db2517234.pdf", "entity": "susan abbott", "type": "person"}
+{"file": "docs/usaid-s4d-concept-note-pro-info-cf8db2517234.pdf", "entity": "johnny walsh", "type": "person"}
+{"file": "docs/usaid-s4d-concept-note-pro-info-cf8db2517234.pdf", "entity": "lorri anne meils", "type": "person"}
+{"file": "docs/usaid-s4d-concept-note-pro-info-cf8db2517234.pdf", "entity": "meral karan", "type": "person"}
+{"file": "docs/usaid-s4d-concept-note-pro-info-cf8db2517234.pdf", "entity": "lauren kirby", "type": "person"}
+{"file": "docs/usaid-s4d-concept-note-pro-info-cf8db2517234.pdf", "entity": "scott w busby", "type": "person"}
+{"file": "docs/usaid-s4d-concept-note-pro-info-cf8db2517234.pdf", "entity": "usaid", "type": "organization"}
+{"file": "docs/usaid-s4d-concept-note-pro-info-cf8db2517234.pdf", "entity": "state us", "type": "organization"}
+{"file": "docs/usaid-s4d-concept-note-pro-info-cf8db2517234.pdf", "entity": "oecd", "type": "organization"}
+{"file": "docs/usaid-s4d-concept-note-pro-info-cf8db2517234.pdf", "entity": "eu", "type": "organization"}
+{"file": "docs/usaid-s4d-concept-note-pro-info-cf8db2517234.pdf", "entity": "g7 rrm", "type": "organization"}
+{"file": "docs/usaid-s4d-concept-note-pro-info-cf8db2517234.pdf", "entity": "nsc", "type": "organization"}
+{"file": "docs/usaid-s4d-concept-note-pro-info-cf8db2517234.pdf", "entity": "democracy summit core group", "type": "organization"}
+{"file": "docs/usaid-s4d-concept-note-pro-info-cf8db2517234.pdf", "entity": "s4d", "type": "program"}
+{"file": "docs/usaid-s4d-concept-note-pro-info-cf8db2517234.pdf", "entity": "proinfo", "type": "program"}
+{"file": "docs/usaid-s4d-concept-note-pro-info-cf8db2517234.pdf", "entity": "misdis resource hub", "type": "program"}
+{"file": "docs/usaid-s4d-concept-note-pro-info-cf8db2517234.pdf", "entity": "google vault", "type": "technology"}
+{"file": "docs/webinar-today-1-00-p-m-266dde385e09.pdf", "entity": "daniel stolkowski", "type": "person"}
+{"file": "docs/webinar-today-1-00-p-m-266dde385e09.pdf", "entity": "daniel rogers", "type": "person"}
+{"file": "docs/webinar-today-1-00-p-m-266dde385e09.pdf", "entity": "diana parzik", "type": "person"}
+{"file": "docs/webinar-today-1-00-p-m-266dde385e09.pdf", "entity": "global disinformation index", "type": "organization"}
+{"file": "docs/webinar-today-1-00-p-m-266dde385e09.pdf", "entity": "office of security", "type": "organization"}
+{"file": "docs/webinar-today-1-00-p-m-266dde385e09.pdf", "entity": "bureau for development democracy and innovation", "type": "organization"}
+{"file": "docs/webinar-today-1-00-p-m-266dde385e09.pdf", "entity": "center for democracy human rights and governance", "type": "organization"}
+{"file": "docs/webinar-today-1-00-p-m-266dde385e09.pdf", "entity": "new york university", "type": "organization"}
+{"file": "docs/webinar-today-1-00-p-m-266dde385e09.pdf", "entity": "united nations development programme", "type": "organization"}
+{"file": "docs/webinar-today-1-00-p-m-266dde385e09.pdf", "entity": "cybercrime and global security masters program", "type": "program"}
+{"file": "docs/webinar-today-1-00-p-m-266dde385e09.pdf", "entity": "sec guest speaker series", "type": "program"}
+{"file": "docs/webinar-today-1-00-p-m-266dde385e09.pdf", "entity": "new york", "type": "place"}
+{"file": "docs/webinar-today-1-00-p-m-266dde385e09.pdf", "entity": "google vault", "type": "technology"}
+{"file": "docs/webinar-today-1-00-p-m-266dde385e09.pdf", "entity": "usaid", "type": "organization"}

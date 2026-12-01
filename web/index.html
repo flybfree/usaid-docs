@@ -30,8 +30,8 @@
         <ol id="top-entities" class="top-entities"></ol>
       </div>
       <div class="panel">
-        <h3>No-text PDFs (OCR skipped)</h3>
-        <p class="hint">42 scanned/image PDFs have no text layer — not OCR'd, not faked.</p>
+        <h3>Scanned PDFs (no text layer)</h3>
+        <p class="hint">PDFs without a text layer — click one to open it in the viewer.</p>
         <ul id="textless-list" class="textless"></ul>
       </div>
     </div>
@@ -82,6 +82,16 @@
     </div>
   </section>
 </main>
+
+<!-- PDF viewer overlay (native browser viewer = toolbar + page navigation) -->
+<div id="pdf-viewer" class="pdf-viewer" aria-hidden="true" role="dialog" aria-label="PDF viewer">
+  <div class="pdf-toolbar">
+    <button id="pdf-back" class="ghost pdf-back" title="Back">← Back</button>
+    <span id="pdf-title" class="pdf-title"></span>
+    <button id="pdf-close" class="pdf-close" title="Close (Esc)">✕ Close</button>
+  </div>
+  <iframe id="pdf-iframe" class="pdf-frame" title="PDF viewer"></iframe>
+</div>
 
 <script src="app.js"></script>
 </body>

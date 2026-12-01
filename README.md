@@ -13,7 +13,7 @@ search, tagging/summaries, and cross-document entity/relationship analysis.
 ## Web interface
 `web/` contains a self-contained interactive explorer (no build step):
 - `web/index.html` + `web/style.css` + `web/app.js` + `web/data/app.json`
-- Overview — totals, top entities, full textless (OCR-skipped) list
+- Overview — totals, top entities, full scanned-PDFs list (clickable)
 - Documents — search/filter over summaries, tags, entities, excerpts
 - Graph — force-directed entity graph (drag to pan, wheel to zoom, click to focus,
   filter by edge weight)
@@ -45,15 +45,20 @@ browsers on `file://` — use the local server).
 - `python3 tools/summarize.py [--limit N]` — excerpt mode (2000-char context)
 - `python3 tools/summarize.py --full [--limit N]` — whole-document mode
   (writes summaries_full.jsonl / entities_full.jsonl, context='full-document')
-- Outputs: `index/summaries.jsonl` (excerpt-2000, 204 rows),
-  `index/entities.jsonl` (excerpt-2000, ~2,462 mentions),
-  `index/summaries_full.jsonl` (whole-document, 204 rows),
-  `index/entities_full.jsonl` (whole-document, ~4,837 mentions)
-- Whole-document mode: 201 docs are fully summarized from whole text.
-  Three large files could not be summarized in one call (the model loops on them);
-  they were chunked (30,000-char chunks, merged) and are labeled
-  context='full-document-chunked' — they are not pristine whole-document summaries
-  (chunks 1, 5, 12, 14, 15 of the 15 for the biggest file failed to parse).
+- Outputs: `index/summaries_full.jsonl` (whole-document, 243 rows),
+  `index/entities_full.jsonl` (whole-document)
+- Whole-document mode: 243 of 248 docs have a full-document summary.
+  3 MP4s have no transcript; 2 PDFs were skipped by the model as unparseable
+  (`consolidated-q-a`, `ddi-drg-power-briefing`) — see limits above.
+
+`tools/ocr_textless.py` — renders scanned/image PDFs with pdftoppm, OCRs with
+tesseract, merges results into `index/txt/*.txt`:
+- `python3 tools/ocr_textless.py` — OCR all PDFs currently under 200 chars
+
+`tools/make_app_json.py` — rebuilds `web/data/app.json` (docs + graph + stats)
+after OCR/summarize changes. Note: `tools/index.py build` will NOT overwrite
+non-empty OCR'd `index/txt/*.txt` files with a failed pdftotext re-extraction
+(failure preserves prior text instead).
 
 Honest limits:
 - Summaries are model-written (inkling-2-mini via http://192.168.3.181:8080/v1).
@@ -61,13 +66,36 @@ Honest limits:
   the full-document graph and index prefer those.
 - Entities are model-extracted, normalized (lowercased, accent-stripped),
   NOT verified; some are noisy (e.g. "google vault").
-- OCR is NOT done: 42 scanned/image PDFs have no text layer and could not be
-  OCR'd (no tesseract, no root) — they are skipped, labeled as skipped.
+- OCR: 46 of the 47 textless scanned PDFs were OCR'd with tesseract (via
+  `tools/ocr_textless.py`, pdftoppm at 200 dpi, up to 20 pages per PDF) and are
+  now summarized from their OCR'd text. One file (a 1-page survey form that
+  OCR'd to 99 chars) is honestly near-empty, and the 3 MP4s have no transcript.
+  The 6 email-export PDFs (mostly attachments with no readable body text, e.g.
+  "image916687.png") OCR'd to very short content by design — they are
+  honestly near-empty.
+- 2 PDFs could not be summarized by the model (JSON/parse failures, matching the
+  known full-document limitation): `consolidated-q-a-a8cbdb8346b0.pdf` and
+  `ddi-drg-power-briefing-e2f0f94cde04.pdf` — text is present, summaries absent.
 - 3 video files have no transcript — named in the index only.
 - Graph edges are co-occurrence >= 2 shared docs, weighted by count
-  (668 nodes, 8,332 edges from full-document entities).
+  (739 nodes, 9,002 edges from full-document entities; rebuilt from the
+  post-OCR corpus).
 - Summaries and entities are model-extracted, not verified. Generated and
   rebuilt 2026-12-01.
+
+## PDF viewer (scanned docs)
+The web interface embeds a PDF viewer for any scanned/image PDF in the corpus:
+- Open a document from the Overview or Documents view, or click its row in
+  the "Scanned PDFs (no text layer)" panel of the Overview — this opens the
+  native browser PDF viewer with its toolbar and page navigation (zoom, page
+  numbers, prev/next) inside an in-page overlay.
+- Viewer URLs serve from `web/docs/` (symlinked to the repo's `docs/`), so
+  `python3 -m http.server 8080 --directory web` from the repo root serves
+  PDFs at `http://<host>:8080/docs/<name>.pdf`.
+- Exit viewer with ✕, ← Back, Esc, or clicking the dimmed backdrop.
+- For PDFs that OCR'd to very short content (attachments-heavy email exports,
+  survey forms), the viewer is still the correct path — there is no text layer
+  to display.
 
 ## Re-crawl
 `python3 tools/download.py` — re-fetches documents listed in

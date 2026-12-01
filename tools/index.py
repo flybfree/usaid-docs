@@ -101,6 +101,15 @@ def build():
         rel = ent['file']
         txt = extract(src)
         if not txt or not txt.strip():
+            # keep existing OCR/extracted text — a failed re-extraction must never
+            # erase prior OCR output
+            existing = TXT / (src.name + '.txt')
+            if existing.exists():
+                prev = existing.read_text()
+                if prev.strip():
+                    txt = prev
+                    print(f'  (kept existing text for {rel})', flush=True)
+        if not txt or not txt.strip():
             empty += 1
         out_path = TXT / (src.name + '.txt')
         out_path.write_text(txt)
