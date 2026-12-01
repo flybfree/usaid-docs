@@ -138,14 +138,15 @@ def search(q, limit=10):
 def load_summaries():
     import json as _json
     out = {}
-    sp = Path('/home/rich/usaid-docs/index/summaries.jsonl')
-    if sp.exists():
-        for line in sp.read_text().splitlines():
-            try:
-                rec = _json.loads(line)
-                out[rec['file']] = rec
-            except Exception:
-                pass
+    for sp in [Path('/home/rich/usaid-docs/index/summaries.jsonl'),
+               Path('/home/rich/usaid-docs/index/summaries_full.jsonl')]:
+        if sp.exists():
+            for line in sp.read_text().splitlines():
+                try:
+                    rec = _json.loads(line)
+                    out[rec['file']] = rec
+                except Exception:
+                    pass
     return out
 
 def show(name_substr, limit=5):
@@ -161,7 +162,8 @@ def show(name_substr, limit=5):
         sumrec = summaries.get(f)
         print(f'\n{f}\n  title: {t}\n  tags: {", ".join(tags_out)}')
         if sumrec:
-            print(f'  model summary: {sumrec["summary"]}')
+            ctx = sumrec.get('context', 'excerpt-2000')
+            print(f'  model summary ({ctx}): {sumrec["summary"]}')
         else:
             print(f'  model summary: (not generated — skipped)')
         print(f'  excerpt: {ex[:400]}')
@@ -221,18 +223,40 @@ def build_graph():
     """Named-entity graph from index/entities.jsonl."""
     import collections
     from pathlib import Path as P
-    ent_path = P('/home/rich/usaid-docs/index/entities.jsonl')
-    if not ent_path.exists():
-        print('no entities.jsonl yet')
-        return
+    # full-document entities win per-file; excerpt entities fill only files lacking full
+    full_files = set()
+    full_entities_path = Path('/home/rich/usaid-docs/index/entities_full.jsonl')
+    excerpt_entities_path = Path('/home/rich/usaid-docs/index/entities.jsonl')
+    if full_entities_path.exists():
+        for line in full_entities_path.read_text().splitlines():
+            try:
+                rec = json.loads(line)
+            except Exception:
+                continue
+            full_files.add(rec['file'])
     by_doc = collections.defaultdict(list)
-    doc_type = {}
-    for line in ent_path.read_text().splitlines():
-        try:
-            rec = json.loads(line)
-        except Exception:
-            continue
-        by_doc[rec['file']].append((rec['entity'], rec['type']))
+    if full_entities_path.exists():
+        for line in full_entities_path.read_text().splitlines():
+            try:
+                rec = json.loads(line)
+            except Exception:
+                continue
+            name = rec.get('entity')
+            etype = rec.get('type') or ''
+            if name:
+                by_doc[rec['file']].append((name, etype))
+    if excerpt_entities_path.exists():
+        for line in excerpt_entities_path.read_text().splitlines():
+            try:
+                rec = json.loads(line)
+            except Exception:
+                continue
+            if rec['file'] in full_files:
+                continue
+            name = rec.get('entity')
+            etype = rec.get('type') or ''
+            if name:
+                by_doc[rec['file']].append((name, etype))
     entity_types = {}
     entity_docs = collections.defaultdict(list)
     for doc, ents in by_doc.items():
@@ -260,7 +284,7 @@ def build_graph():
     nodes.sort(key=lambda n: -n['doc_count'])
     out = {'nodes': nodes, 'edges': edges,
            'model': 'inkling-2-mini',
-           'source': 'index/entities.jsonl (model-extracted, unverified)',
+           'source': 'index/entities_full.jsonl (full-document model-extracted, unverified); excerpt entities for files lacking full-document coverage',
            'generated': __import__('datetime').datetime.utcnow().isoformat() + 'Z'}
     json.dump(out, open('/home/rich/usaid-docs/index/graph.json', 'w'), indent=2)
     print(f'entities (>=2 docs): {len(nodes)}, edges: {len(edges)}')
@@ -274,14 +298,34 @@ def build_graph():
 def entity_query(name_substr, limit=20):
     """Show entity node + its top co-occurring entities."""
     import collections
-    ent_path = Path('/home/rich/usaid-docs/index/entities.jsonl')
+    full_entities_path = Path('/home/rich/usaid-docs/index/entities_full.jsonl')
+    excerpt_entities_path = Path('/home/rich/usaid-docs/index/entities.jsonl')
+    full_files = set()
+    if full_entities_path.exists():
+        for line in full_entities_path.read_text().splitlines():
+            try:
+                full_files.add(json.loads(line)['file'])
+            except Exception:
+                pass
     by_doc = collections.defaultdict(list)
-    for line in ent_path.read_text().splitlines():
-        try:
-            rec = json.loads(line)
-        except Exception:
-            continue
-        by_doc[rec['file']].append(rec['entity'])
+    if full_entities_path.exists():
+        for line in full_entities_path.read_text().splitlines():
+            try:
+                rec = json.loads(line)
+            except Exception:
+                continue
+            if rec.get('entity'):
+                by_doc[rec['file']].append(rec['entity'])
+    if excerpt_entities_path.exists():
+        for line in excerpt_entities_path.read_text().splitlines():
+            try:
+                rec = json.loads(line)
+            except Exception:
+                continue
+            if rec['file'] in full_files:
+                continue
+            if rec.get('entity'):
+                by_doc[rec['file']].append(rec['entity'])
     target = None
     for doc, ents in by_doc.items():
         for e in ents:

@@ -5,7 +5,7 @@ search, tagging/summaries, and cross-document entity/relationship analysis.
 
 ## Layout
 - `docs/` — downloaded documents, organized by source path
-- `index/` — manifest.json, txt/ (extracted text, 248 files), search.sqlite (FTS5), summaries.jsonl, entities.jsonl, graph.json
+- `index/` — manifest.json, txt/ (extracted text, 248 files), search.sqlite (FTS5), summaries.jsonl + summaries_full.jsonl, entities.jsonl + entities_full.jsonl, graph.json
 - `tools/download.py` — live-fetch downloader
 - `tools/index.py` — extraction, search, tags, graph, entities
 - `tools/summarize.py` — model-written summaries + entity extraction
@@ -25,20 +25,32 @@ search, tagging/summaries, and cross-document entity/relationship analysis.
 - `python3 tools/index.py entity <name>` — one entity's docs + co-occurring entities
 
 `tools/summarize.py` — model-written summaries + named-entity extraction:
-- `python3 tools/summarize.py [--limit N]` — incremental, skips docs already done
-- Outputs: `index/summaries.jsonl` (summary + entities per doc) and
-  `index/entities.jsonl` (one line per entity per doc)
+- `python3 tools/summarize.py [--limit N]` — excerpt mode (2000-char context)
+- `python3 tools/summarize.py --full [--limit N]` — whole-document mode
+  (writes summaries_full.jsonl / entities_full.jsonl, context='full-document')
+- Outputs: `index/summaries.jsonl` (excerpt-2000, 204 rows),
+  `index/entities.jsonl` (excerpt-2000, ~2,462 mentions),
+  `index/summaries_full.jsonl` (whole-document, 204 rows),
+  `index/entities_full.jsonl` (whole-document, ~4,837 mentions)
+- Whole-document mode: 201 docs are fully summarized from whole text.
+  Three large files could not be summarized in one call (the model loops on them);
+  they were chunked (30,000-char chunks, merged) and are labeled
+  context='full-document-chunked' — they are not pristine whole-document summaries
+  (chunks 1, 5, 12, 14, 15 of the 15 for the biggest file failed to parse).
 
 Honest limits:
-- Summaries are model-written (inkling-2-mini via http://192.168.3.181:8080/v1)
-  from a 2000-char excerpt — NOT verified ground truth, and the first
-  ~2000 chars are the only context (not the whole document)
+- Summaries are model-written (inkling-2-mini via http://192.168.3.181:8080/v1).
+  NOT verified ground truth. Whole-document mode sends the full extracted text;
+  the full-document graph and index prefer those.
 - Entities are model-extracted, normalized (lowercased, accent-stripped),
-  NOT verified; a dozen of them are noisy (e.g. "google vault")
+  NOT verified; some are noisy (e.g. "google vault").
 - OCR is NOT done: 42 scanned/image PDFs have no text layer and could not be
-  OCR'd (no tesseract, no root) — they are skipped, labeled as skipped
-- 3 video files have no transcript — named in the index only
+  OCR'd (no tesseract, no root) — they are skipped, labeled as skipped.
+- 3 video files have no transcript — named in the index only.
 - Graph edges are co-occurrence >= 2 shared docs, weighted by count
+  (668 nodes, 8,332 edges from full-document entities).
+- Summaries and entities are model-extracted, not verified. Generated and
+  rebuilt 2026-12-01.
 
 ## Re-crawl
 `python3 tools/download.py` — re-fetches documents listed in
