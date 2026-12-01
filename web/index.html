@@ -83,14 +83,18 @@
   </section>
 </main>
 
-<!-- PDF viewer overlay (native browser viewer = toolbar + page navigation) -->
-<div id="pdf-viewer" class="pdf-viewer" aria-hidden="true" role="dialog" aria-label="PDF viewer">
+<!-- Document viewer overlay (PDF: native viewer; video: browser <video>) -->
+<div id="pdf-viewer" class="pdf-viewer" aria-hidden="true" role="dialog" aria-label="Document viewer">
   <div class="pdf-toolbar">
     <button id="pdf-back" class="ghost pdf-back" title="Back">← Back</button>
     <span id="pdf-title" class="pdf-title"></span>
     <button id="pdf-close" class="pdf-close" title="Close (Esc)">✕ Close</button>
   </div>
-  <iframe id="pdf-iframe" class="pdf-frame" title="PDF viewer"></iframe>
+  <div id="viewer-stage" class="pdf-frame">
+    <iframe id="pdf-iframe" class="pdf-frame--full" title="PDF viewer"></iframe>
+    <video id="video-el" class="pdf-frame--full" controls playsinline preload="metadata"></video>
+  </div>
+  <div id="video-note" class="video-note" hidden></div>
 </div>
 
 <script src="app.js"></script>

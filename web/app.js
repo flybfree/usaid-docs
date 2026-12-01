@@ -21,18 +21,59 @@ function pdfUrlFor(file) {
   const base = String(file).replace(/^docs\//, '');
   return 'docs/' + base;
 }
+function videoUrlFor(file) {
+  const base = String(file).replace(/^docs\//, '');
+  return 'docs/' + base;
+}
+function liveUrlFor(file) {
+  const base = String(file).replace(/^docs\//, '');
+  return 'https://www.usaid.gov/files/' + base;
+}
 function openPdf(file) {
   const viewer = $('#pdf-viewer');
+  const iframe = $('#pdf-iframe');
+  const video = $('#video-el');
+  const note = $('#video-note');
+  const isVideo = /\.mp4$/i.test(file);
   $('#pdf-title').textContent = shortName(file);
-  $('#pdf-iframe').src = pdfUrlFor(file);
+  note.hidden = true;
+  note.textContent = '';
+  if (isVideo) {
+    iframe.removeAttribute('src');
+    iframe.style.display = 'none';
+    video.style.display = 'block';
+    video.src = videoUrlFor(file);
+    video.load();
+    video.play().catch(() => {});
+  } else {
+    video.pause();
+    video.style.display = 'none';
+    video.removeAttribute('src');
+    iframe.style.display = 'block';
+    iframe.src = pdfUrlFor(file);
+  }
   viewer.classList.add('open');
   viewer.setAttribute('aria-hidden', 'false');
 }
 function closePdf() {
   $('#pdf-viewer').classList.remove('open');
   $('#pdf-viewer').setAttribute('aria-hidden', 'true');
-  $('#pdf-iframe').src = 'about:blank';
+  const video = $('#video-el');
+  video.pause();
+  video.removeAttribute('src');
+  $('#pdf-iframe').removeAttribute('src');
 }
+// If a video fails to load (e.g. local LFS pointer — bytes never fetched),
+// say so honestly and offer the live URL as a fallback.
+$('#video-el')?.addEventListener('error', () => {
+  const video = $('#video-el');
+  const note = $('#video-note');
+  const src = video.src;
+  const base = src.split('/').pop();
+  note.hidden = false;
+  note.innerHTML = `Video bytes aren't available locally (Git LFS object not fetched on this machine). ` +
+    `<a href="${liveUrlFor('docs/' + base)}" target="_blank" rel="noopener">Play from the live usaid.gov URL</a>`;
+});
 document.addEventListener('keydown', e => { if (e.key === 'Escape') closePdf(); });
 $('#pdf-close')?.addEventListener('click', closePdf);
 $('#pdf-back')?.addEventListener('click', closePdf);
@@ -73,7 +114,7 @@ function renderOverview() {
   const textless = DATA.docs.filter(d => d.textless).sort((a, b) => a.title.localeCompare(b.title));
   $('#textless-list').innerHTML = textless.length
     ? textless.map(d => `
-    <li data-file="${esc(d.file)}" title="Open PDF"><span class="txt">${esc(shortName(d.file))}</span><span class="size">no text</span></li>
+    <li data-file="${esc(d.file)}" title="Open document"><span class="txt">${esc(shortName(d.file))}</span><span class="size">${d.file.toLowerCase().endsWith('.mp4') ? 'video' : 'no text'}</span></li>
   `).join('')
     : '<li class="pdf-hint">None currently — all scanned PDFs have been OCR&#39;d.</li>';
   $$('#textless-list li[data-file]').forEach(li => li.addEventListener('click', () => openPdf(li.dataset.file)));
@@ -144,7 +185,7 @@ function renderDocDetail(file) {
   const ents = (d.entities || []).slice(0, 40).map(e =>
     `<button class="entity" data-entity="${esc(e.name)}"><span>${esc(e.name)}</span><span class="t">${esc(e.type)}</span></button>`).join('');
   $('#doc-detail').innerHTML = `
-    <h2>${esc(shortName(d.file))} ${d.file.toLowerCase().endsWith('.pdf') ? '<button id="pdf-open" class="pdf-open">⧉ Open PDF</button>' : ''}</h2>
+    <h2>${esc(shortName(d.file))} ${d.file.toLowerCase().endsWith('.pdf') ? '<button id="pdf-open" class="pdf-open">⧉ Open PDF</button>' : ''} ${d.file.toLowerCase().endsWith('.mp4') ? '<button id="pdf-open" class="pdf-open">▶ Play video</button>' : ''}</h2>
     <div class="fpath">${esc(d.file)}</div>
     <div class="context-line">${ctxBadge}
       ${d.model ? `<span class="hint" style="margin:0">model: ${esc(d.model)}</span>` : ''}

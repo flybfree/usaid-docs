@@ -83,6 +83,19 @@ Honest limits:
 - Summaries and entities are model-extracted, not verified. Generated and
   rebuilt 2026-12-01.
 
+## MP4 viewer
+The web interface also plays the 3 video sources (`.mp4`) via an in-page
+<video> player inside the same overlay:
+- `web/docs/` symlink serves them at `/docs/<name>.mp4`. Video playback needs
+  HTTP Range support for seeking — `python3 -m http.server` does not provide
+  it, so use `python3 tools/serve.py --directory web --bind 0.0.0.0 --port 8080`
+  instead (proven to serve 206 partial content for MP4).
+- Expected to work out of the box once the LFS bytes are pulled (`git lfs pull`,
+  ~960 MB). If the bytes are missing, the player shows an honest note and links
+  out to the live usaid.gov URL instead of erroring silently.
+- As of 2026-12-01 the three MP4s (~372 MB / ~249 MB / ~337 MB) are present
+  locally after `git lfs pull`.
+
 ## PDF viewer (scanned docs)
 The web interface embeds a PDF viewer for any scanned/image PDF in the corpus:
 - Open a document from the Overview or Documents view, or click its row in
@@ -90,8 +103,8 @@ The web interface embeds a PDF viewer for any scanned/image PDF in the corpus:
   native browser PDF viewer with its toolbar and page navigation (zoom, page
   numbers, prev/next) inside an in-page overlay.
 - Viewer URLs serve from `web/docs/` (symlinked to the repo's `docs/`), so
-  `python3 -m http.server 8080 --directory web` from the repo root serves
-  PDFs at `http://<host>:8080/docs/<name>.pdf`.
+  `python3 tools/serve.py --directory web` from the repo root serves
+  PDFs at `http://<host>:8080/docs/<name>.pdf` (Range support for video).
 - Exit viewer with ✕, ← Back, Esc, or clicking the dimmed backdrop.
 - For PDFs that OCR'd to very short content (attachments-heavy email exports,
   survey forms), the viewer is still the correct path — there is no text layer
