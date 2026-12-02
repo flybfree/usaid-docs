@@ -60,6 +60,15 @@ after OCR/summarize changes. Note: `tools/index.py build` will NOT overwrite
 non-empty OCR'd `index/txt/*.txt` files with a failed pdftotext re-extraction
 (failure preserves prior text instead).
 
+Political-ideology tracking: the tagging heuristic (VOCAB in `tools/index.py` +
+`tools/make_app_json.py`) includes a dedicated ideology set — right-wing, extreme
+right, far-right, far right, alt-right, radical right, conservative, fundamentalist,
+fundamental, far-left, far left, extreme left, radical left. Ideology terms are
+always retained alongside the top keyword tags when present (up to 5). A
+per-term doc-count + first-context report lives in `IDEOLOGY_TRACE.md`.
+Honest caveat: 'fundamental'/'fundamental freedoms' appears in the rights/legal
+framework as well as politics, and will tag on every occurrence.
+
 Honest limits:
 - Summaries are model-written (inkling-2-mini via http://192.168.3.181:8080/v1).
   NOT verified ground truth. Whole-document mode sends the full extracted text;

@@ -28,6 +28,10 @@ VOCAB = [
     'online safety', 'digital', 'media', 'internet', 'human rights',
     'election', 'democracy', 'diplomacy', 'tech', 'platform', 'algorithm',
     'misinformation', 'fake news', 'disinfo', 'propaganda',
+    # political-ideology / extremism tracking terms
+    'right-wing', 'extreme right', 'far-right', 'far right', 'alt-right',
+    'radical right', 'conservative', 'fundamentalist', 'fundamental',
+    'far-left', 'far left', 'extreme left', 'radical left',
 ]
 
 def extract_pdf(path, timeout=120):
@@ -71,13 +75,18 @@ def tags_for(text, k=12):
     low = text.lower()
     hits = sorted(((low.count(w), w) for w in VOCAB if low.count(w)),
                   key=lambda x: -x[0])
+    IDEOLOGY = {'right-wing', 'extreme right', 'far-right', 'far right', 'alt-right', 'radical right', 'conservative', 'fundamentalist', 'fundamental', 'far-left', 'far left', 'extreme left', 'radical left'}
     seen, out = set(), []
     for _, w in hits:
-        if w not in seen:
-            seen.add(w)
-            out.append(w)
+        if w not in IDEOLOGY and w not in seen:
+            seen.add(w); out.append(w)
         if len(out) >= k:
             break
+    # ideology terms are always retained when present (up to 5) — tracking priority
+    extra = 0
+    for w in sorted(w for w in IDEOLOGY if low.count(w)):
+        if w not in seen and extra < 5:
+            seen.add(w); out.append(w); extra += 1
     return out
 
 def excerpt_for(text, sentences=2, max_chars=700):
