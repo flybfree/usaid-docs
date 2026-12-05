@@ -149,3 +149,11 @@ both blocked). Working route, proven 2026-12-05 for batch 2:
 Then: `tools/manifest.py` → `tools/index.py build` → `tools/ocr_textless.py`
 → `tools/index.py build` (again, so OCR text enters FTS) →
 `tools/summarize.py --full` → `tools/index.py graph` → `tools/make_app_json.py`.
+
+Automated since 2026-12-05: cron job `usaid-batch-watch` (847d5919558e),
+twice daily 09:30/21:30 CST, monitor-gated by `tools/watch_new.py` (wrapper
+`~/.hermes/scripts/usaid_batch_watch.sh`): quiet ticks are free, the agent is
+woken only when the listing diverges from the local manifest. On NEW_FILES,
+`tools/fetch_new_batch.py` does the mechanical ingest (zip route first,
+per-file Wayback fallback, verification before placement), then the agent
+runs the rest of the pipeline above and reports to Rich on Telegram.
