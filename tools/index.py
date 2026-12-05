@@ -20,6 +20,15 @@ CT = {'.pdf': 'application/pdf',
       '.xlsx': 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
       '.mp4': 'video/mp4'}
 
+# Documented entity normalization (2026-12-05): the qwen4 extraction pass
+# produced 'usaaid' (typo of USAID) in 68 batch-2 documents, splitting the
+# agency into two graph nodes. Raw model output in entities*.jsonl is left
+# untouched; this map is applied only when building the graph/lookup.
+ENTITY_MERGE = {'usaaid': 'usaid'}
+
+def merge_entity(name):
+    return ENTITY_MERGE.get(name, name)
+
 VOCAB = [
     'disinformation', 'cybersecurity', 'elections', 'social media', 'facebook',
     'meta', 'google', 'google chat', 'whatsapp', 'tiktok', 'youtube', 'x.com',
@@ -259,7 +268,7 @@ def build_graph():
                 rec = json.loads(line)
             except Exception:
                 continue
-            name = rec.get('entity')
+            name = merge_entity(rec.get('entity'))
             etype = rec.get('type') or ''
             if name:
                 by_doc[rec['file']].append((name, etype))
@@ -271,7 +280,7 @@ def build_graph():
                 continue
             if rec['file'] in full_files:
                 continue
-            name = rec.get('entity')
+            name = merge_entity(rec.get('entity'))
             etype = rec.get('type') or ''
             if name:
                 by_doc[rec['file']].append((name, etype))
@@ -333,7 +342,7 @@ def entity_query(name_substr, limit=20):
             except Exception:
                 continue
             if rec.get('entity'):
-                by_doc[rec['file']].append(rec['entity'])
+                by_doc[rec['file']].append(merge_entity(rec['entity']))
     if excerpt_entities_path.exists():
         for line in excerpt_entities_path.read_text().splitlines():
             try:
@@ -343,7 +352,7 @@ def entity_query(name_substr, limit=20):
             if rec['file'] in full_files:
                 continue
             if rec.get('entity'):
-                by_doc[rec['file']].append(rec['entity'])
+                by_doc[rec['file']].append(merge_entity(rec['entity']))
     target = None
     for doc, ents in by_doc.items():
         for e in ents:

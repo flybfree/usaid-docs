@@ -90,7 +90,7 @@ def main():
         'textless_docs': textless_count,
         'entities': len(graph.get('nodes', [])),
         'edges': len(graph.get('edges', [])),
-        'generated': '2026-12-01',
+        'generated': __import__('datetime').date.today().isoformat(),
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps({'docs': docs, 'graph': graph, 'stats': stats}, indent=1))

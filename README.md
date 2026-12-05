@@ -5,7 +5,7 @@ search, tagging/summaries, and cross-document entity/relationship analysis.
 
 ## Layout
 - `docs/` — downloaded documents, organized by source path
-- `index/` — manifest.json, txt/ (extracted text, 248 files), search.sqlite (FTS5), summaries.jsonl + summaries_full.jsonl, entities.jsonl + entities_full.jsonl, graph.json
+- `index/` — manifest.json, txt/ (extracted text, 459 files), search.sqlite (FTS5), summaries.jsonl + summaries_full.jsonl, entities.jsonl + entities_full.jsonl, graph.json
 - `tools/download.py` — live-fetch downloader
 - `tools/index.py` — extraction, search, tags, graph, entities
 - `tools/summarize.py` — model-written summaries + entity extraction
@@ -21,7 +21,7 @@ search, tagging/summaries, and cross-document entity/relationship analysis.
 
 Serve it locally (no installs):
 `cd web && python3 -m http.server 8080` → http://127.0.0.1:8080/
-The data bundle (`web/data/app.json`, ~1 MB) is generated from
+The data bundle (`web/data/app.json`, ~10 MB) is generated from
 `summaries_full.jsonl` + `entities_full.jsonl` + `graph.json` + SQLite FTS5
 and is committed to the repo, so the interface can be served from any static
 host or opened from `file://` (fetch of `data/app.json` may be blocked by
@@ -52,11 +52,12 @@ browsers on `file://` — use the local server).
 - `python3 tools/summarize.py [--limit N]` — excerpt mode (2000-char context)
 - `python3 tools/summarize.py --full [--limit N]` — whole-document mode
   (writes summaries_full.jsonl / entities_full.jsonl, context='full-document')
-- Outputs: `index/summaries_full.jsonl` (whole-document, 243 rows),
+- Outputs: `index/summaries_full.jsonl` (whole-document, 456 rows),
   `index/entities_full.jsonl` (whole-document)
-- Whole-document mode: 243 of 248 docs have a full-document summary.
-  3 MP4s have no transcript; 2 PDFs were skipped by the model as unparseable
-  (`consolidated-q-a`, `ddi-drg-power-briefing`) — see limits above.
+- Whole-document mode: 456 of 459 docs have a full-document summary.
+  The 3 MP4s have no transcript. The 2 PDFs that inkling-2-mini could not
+  parse (`consolidated-q-a`, `ddi-drg-power-briefing`) were summarized
+  successfully by the 2026-12-05 model pass (qwen4-35b-a3b-balanced).
 
 `tools/ocr_textless.py` — renders scanned/image PDFs with pdftoppm, OCRs with
 tesseract, merges results into `index/txt/*.txt`:
@@ -77,11 +78,17 @@ Honest caveat: 'fundamental'/'fundamental freedoms' appears in the rights/legal
 framework as well as politics, and will tag on every occurrence.
 
 Honest limits:
-- Summaries are model-written (inkling-2-mini via http://192.168.3.181:8080/v1).
-  NOT verified ground truth. Whole-document mode sends the full extracted text;
-  the full-document graph and index prefer those.
+- Summaries are model-written. Batch 1: inkling-2-mini via
+  http://192.168.3.181:8080/v1 (2026-12-01). Batch 2 + the 2 previously
+  unparseable PDFs: qwen4-35b-a3b-balanced, same endpoint (2026-12-05) —
+  inkling-2-mini is no longer served on area51/prism. The model name and
+  endpoint are recorded per row in the jsonl files. NOT verified ground
+  truth. Whole-document mode sends the full extracted text; the
+  full-document graph and index prefer those.
 - Entities are model-extracted, normalized (lowercased, accent-stripped),
-  NOT verified; some are noisy (e.g. "google vault").
+  NOT verified; some are noisy (e.g. "google vault"). The 2026-12-05 pass
+  produced "usaaid" (typo) in 68 docs; graph building merges it into "usaid"
+  via the documented ENTITY_MERGE map in `tools/index.py` (raw jsonl untouched).
 - OCR: 46 of the 47 textless scanned PDFs were OCR'd with tesseract (via
   `tools/ocr_textless.py`, pdftoppm at 200 dpi, up to 20 pages per PDF) and are
   now summarized from their OCR'd text. One file (a 1-page survey form that
@@ -89,15 +96,15 @@ Honest limits:
   The 6 email-export PDFs (mostly attachments with no readable body text, e.g.
   "image916687.png") OCR'd to very short content by design — they are
   honestly near-empty.
-- 2 PDFs could not be summarized by the model (JSON/parse failures, matching the
-  known full-document limitation): `consolidated-q-a-a8cbdb8346b0.pdf` and
-  `ddi-drg-power-briefing-e2f0f94cde04.pdf` — text is present, summaries absent.
+- The 2 PDFs inkling-2-mini could not parse (`consolidated-q-a-a8cbdb8346b0.pdf`,
+  `ddi-drg-power-briefing-e2f0f94cde04.pdf`) were summarized by qwen4 on
+  2026-12-05 — no docs lack a summary except the 3 MP4s.
 - 3 video files have no transcript — named in the index only.
 - Graph edges are co-occurrence >= 2 shared docs, weighted by count
-  (739 nodes, 9,002 edges from full-document entities; rebuilt from the
-  post-OCR corpus).
-- Summaries and entities are model-extracted, not verified. Generated and
-  rebuilt 2026-12-01.
+  (1,288 nodes, 24,407 edges from full-document entities; rebuilt
+  2026-12-05 over the full 459-doc corpus).
+- Summaries and entities are model-extracted, not verified. Batch 1 generated
+  2026-12-01; batch 2 summarized, indexed, and rebuilt 2026-12-05.
 
 ## MP4 viewer
 The web interface also plays the 3 video sources (`.mp4`) via an in-page
@@ -130,3 +137,15 @@ The web interface embeds a PDF viewer for any scanned/image PDF in the corpus:
 `python3 tools/download.py` — re-fetches documents listed in
 `file-links.txt` (workspace of the browser-use crawl used for the original
 mirror). After re-crawl, re-run `python3 tools/index.py build`.
+
+For later batches the live site is Cloudflare-gated (curl and headless Chrome
+both blocked). Working route, proven 2026-12-05 for batch 2:
+1. Enumerate the listing via a Wayback snapshot of https://www.usaid.gov/
+   (record ids `publication-*` / `batch-N-*` give batch membership).
+2. Prefer the site's own batch zip (`/downloads/usaid-files-batch-N.zip`) if
+   Wayback has it; cross-check with per-file `/files/` captures.
+3. Verify: filenames match the live listing exactly; hash-compare
+   individually fetched copies against the zip; check `%PDF` magic.
+Then: `tools/manifest.py` → `tools/index.py build` → `tools/ocr_textless.py`
+→ `tools/index.py build` (again, so OCR text enters FTS) →
+`tools/summarize.py --full` → `tools/index.py graph` → `tools/make_app_json.py`.
