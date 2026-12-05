@@ -18,7 +18,9 @@ ENTITIES_FULL = ROOT / 'index' / 'entities_full.jsonl'
 TXT_DIR = ROOT / 'index' / 'txt'
 
 ENDPOINT = 'http://192.168.3.181:8080/v1/chat/completions'
-MODEL = 'inkling-2-mini'
+# 2026-12-05: inkling-2-mini no longer served on area51/prism; both routes now
+# serve qwen4-35b-a3b-balanced. Model name is recorded per-row in the jsonl.
+MODEL = 'qwen4-35b-a3b-balanced'
 
 PROMPT = """Summarize this internal U.S. Agency for International Development (USAID) document. From the text below, write a summary and a list of named entities.
 

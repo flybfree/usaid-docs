@@ -28,8 +28,15 @@ host or opened from `file://` (fetch of `data/app.json` may be blocked by
 browsers on `file://` — use the local server).
 
 ## Provenance discipline
-- Everything here is a live fetch (not a Wayback snapshot).
-- Anything that can't be fetched live is left out and noted, never faked.
+- Batch 1 (248 files): live fetch from usaid.gov on 2026-12-01.
+- Batch 2 (211 files): appeared on usaid.gov ~2026-12-03/04 as the "Transparency and
+  Accountability" collection's second batch. The live site is Cloudflare-gated, so these
+  came from Internet Archive snapshots of the live site: homepage listing snapshot
+  2026-12-05 (459 records: 248 publication-* + 211 batch-2-*), per-file captures
+  2026-12-04, and the site's own `usaid-files-batch-2.zip` (captured 2026-12-04,
+  211 files). All 211 filenames match the live listing exactly; individually fetched
+  copies were hash-compared against the zip (52/53 byte-identical, 1 identical content).
+- Anything that can't be fetched is left out and noted, never faked.
 - The mirror is only as current as the last crawl.
 
 ## Tooling
